@@ -1,3 +1,5 @@
+"""Check the raw data for gaps, duplicates and unusual amounts."""
+
 import pandas as pd
 
 audit = pd.read_csv("data/raw/audit_opinions.csv")
