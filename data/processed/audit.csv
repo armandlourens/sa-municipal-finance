@@ -1,0 +1,2314 @@
+muni_code,muni_name,year,opinion,audit_group
+BUF,Buffalo City,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+BUF,Buffalo City,2018,Qualified,Bad
+BUF,Buffalo City,2019,Qualified,Bad
+BUF,Buffalo City,2020,Qualified,Bad
+BUF,Buffalo City,2021,Qualified,Bad
+BUF,Buffalo City,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+BUF,Buffalo City,2023,Qualified,Bad
+BUF,Buffalo City,2024,Qualified,Bad
+BUF,Buffalo City,2025,Qualified,Bad
+CPT,Cape Town,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+CPT,Cape Town,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+CPT,Cape Town,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+CPT,Cape Town,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+CPT,Cape Town,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+CPT,Cape Town,2022,Unqualified - No findings,Clean
+CPT,Cape Town,2023,Unqualified - No findings,Clean
+CPT,Cape Town,2024,Unqualified - No findings,Clean
+CPT,Cape Town,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC1,West Coast,2017,Unqualified - No findings,Clean
+DC1,West Coast,2018,Unqualified - No findings,Clean
+DC1,West Coast,2019,Unqualified - No findings,Clean
+DC1,West Coast,2020,Unqualified - No findings,Clean
+DC1,West Coast,2021,Unqualified - No findings,Clean
+DC1,West Coast,2022,Unqualified - No findings,Clean
+DC1,West Coast,2023,Unqualified - No findings,Clean
+DC1,West Coast,2024,Unqualified - No findings,Clean
+DC1,West Coast,2025,Unqualified - No findings,Clean
+DC10,Sarah Baartman,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC10,Sarah Baartman,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC10,Sarah Baartman,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC10,Sarah Baartman,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC10,Sarah Baartman,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC10,Sarah Baartman,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC10,Sarah Baartman,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC10,Sarah Baartman,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC10,Sarah Baartman,2025,Unqualified - No findings,Clean
+DC12,Amathole,2017,Qualified,Bad
+DC12,Amathole,2018,Qualified,Bad
+DC12,Amathole,2019,Disclaimer of opinion,Bad
+DC12,Amathole,2020,Adverse opinion,Bad
+DC12,Amathole,2021,Adverse opinion,Bad
+DC12,Amathole,2022,Disclaimer of opinion,Bad
+DC12,Amathole,2023,Disclaimer of opinion,Bad
+DC12,Amathole,2024,Qualified,Bad
+DC12,Amathole,2025,Qualified,Bad
+DC13,Chris Hani,2017,Qualified,Bad
+DC13,Chris Hani,2018,Qualified,Bad
+DC13,Chris Hani,2019,Disclaimer of opinion,Bad
+DC13,Chris Hani,2020,Disclaimer of opinion,Bad
+DC13,Chris Hani,2021,Disclaimer of opinion,Bad
+DC13,Chris Hani,2022,Qualified,Bad
+DC13,Chris Hani,2023,Qualified,Bad
+DC13,Chris Hani,2024,Qualified,Bad
+DC13,Chris Hani,2025,Qualified,Bad
+DC14,Joe Gqabi,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC14,Joe Gqabi,2018,Unqualified - No findings,Clean
+DC14,Joe Gqabi,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC14,Joe Gqabi,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC14,Joe Gqabi,2021,Unqualified - No findings,Clean
+DC14,Joe Gqabi,2022,Unqualified - No findings,Clean
+DC14,Joe Gqabi,2023,Unqualified - No findings,Clean
+DC14,Joe Gqabi,2024,Unqualified - No findings,Clean
+DC14,Joe Gqabi,2025,Unqualified - No findings,Clean
+DC15,O R Tambo,2017,Qualified,Bad
+DC15,O R Tambo,2018,Qualified,Bad
+DC15,O R Tambo,2019,Qualified,Bad
+DC15,O R Tambo,2020,Qualified,Bad
+DC15,O R Tambo,2021,Qualified,Bad
+DC15,O R Tambo,2022,Qualified,Bad
+DC15,O R Tambo,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC15,O R Tambo,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC15,O R Tambo,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC16,Xhariep,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC16,Xhariep,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC16,Xhariep,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC16,Xhariep,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC16,Xhariep,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC16,Xhariep,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC16,Xhariep,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC16,Xhariep,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC16,Xhariep,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC18,Lejweleputswa,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC18,Lejweleputswa,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC18,Lejweleputswa,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC18,Lejweleputswa,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC18,Lejweleputswa,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC18,Lejweleputswa,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC18,Lejweleputswa,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC18,Lejweleputswa,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC18,Lejweleputswa,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC19,Thabo Mofutsanyana,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC19,Thabo Mofutsanyana,2018,Qualified,Bad
+DC19,Thabo Mofutsanyana,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC19,Thabo Mofutsanyana,2020,Qualified,Bad
+DC19,Thabo Mofutsanyana,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC19,Thabo Mofutsanyana,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC19,Thabo Mofutsanyana,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC19,Thabo Mofutsanyana,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC19,Thabo Mofutsanyana,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC2,Cape Winelands DM,2017,Unqualified - No findings,Clean
+DC2,Cape Winelands DM,2018,Unqualified - No findings,Clean
+DC2,Cape Winelands DM,2019,Unqualified - No findings,Clean
+DC2,Cape Winelands DM,2020,Unqualified - No findings,Clean
+DC2,Cape Winelands DM,2021,Unqualified - No findings,Clean
+DC2,Cape Winelands DM,2022,Unqualified - No findings,Clean
+DC2,Cape Winelands DM,2023,Unqualified - No findings,Clean
+DC2,Cape Winelands DM,2024,Unqualified - No findings,Clean
+DC2,Cape Winelands DM,2025,Unqualified - No findings,Clean
+DC20,Fezile Dabi,2017,Adverse opinion,Bad
+DC20,Fezile Dabi,2018,Qualified,Bad
+DC20,Fezile Dabi,2019,Disclaimer of opinion,Bad
+DC20,Fezile Dabi,2020,Qualified,Bad
+DC20,Fezile Dabi,2021,Qualified,Bad
+DC20,Fezile Dabi,2022,Qualified,Bad
+DC20,Fezile Dabi,2023,Qualified,Bad
+DC20,Fezile Dabi,2024,Qualified,Bad
+DC20,Fezile Dabi,2025,Qualified,Bad
+DC21,Ugu,2017,Qualified,Bad
+DC21,Ugu,2018,Adverse opinion,Bad
+DC21,Ugu,2019,Qualified,Bad
+DC21,Ugu,2020,Qualified,Bad
+DC21,Ugu,2021,Qualified,Bad
+DC21,Ugu,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC21,Ugu,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC21,Ugu,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC21,Ugu,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC22,uMgungundlovu,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC22,uMgungundlovu,2018,Qualified,Bad
+DC22,uMgungundlovu,2019,Qualified,Bad
+DC22,uMgungundlovu,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC22,uMgungundlovu,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC22,uMgungundlovu,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC22,uMgungundlovu,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC22,uMgungundlovu,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC22,uMgungundlovu,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC23,Uthukela,2017,Qualified,Bad
+DC23,Uthukela,2018,Qualified,Bad
+DC23,Uthukela,2019,Qualified,Bad
+DC23,Uthukela,2020,Qualified,Bad
+DC23,Uthukela,2021,Qualified,Bad
+DC23,Uthukela,2022,Qualified,Bad
+DC23,Uthukela,2023,Qualified,Bad
+DC23,Uthukela,2024,Qualified,Bad
+DC23,Uthukela,2025,Qualified,Bad
+DC24,Umzinyathi,2017,Adverse opinion,Bad
+DC24,Umzinyathi,2018,Adverse opinion,Bad
+DC24,Umzinyathi,2019,Disclaimer of opinion,Bad
+DC24,Umzinyathi,2020,Disclaimer of opinion,Bad
+DC24,Umzinyathi,2021,Qualified,Bad
+DC24,Umzinyathi,2022,Adverse opinion,Bad
+DC24,Umzinyathi,2023,Adverse opinion,Bad
+DC24,Umzinyathi,2024,Adverse opinion,Bad
+DC24,Umzinyathi,2025,Qualified,Bad
+DC25,Amajuba,2017,Qualified,Bad
+DC25,Amajuba,2018,Qualified,Bad
+DC25,Amajuba,2019,Qualified,Bad
+DC25,Amajuba,2020,Disclaimer of opinion,Bad
+DC25,Amajuba,2021,Qualified,Bad
+DC25,Amajuba,2022,Qualified,Bad
+DC25,Amajuba,2023,Qualified,Bad
+DC25,Amajuba,2024,Qualified,Bad
+DC25,Amajuba,2025,Qualified,Bad
+DC26,Zululand,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC26,Zululand,2018,Qualified,Bad
+DC26,Zululand,2019,Qualified,Bad
+DC26,Zululand,2020,Qualified,Bad
+DC26,Zululand,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC26,Zululand,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC26,Zululand,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC26,Zululand,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC26,Zululand,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC27,Umkhanyakude,2017,Adverse opinion,Bad
+DC27,Umkhanyakude,2018,Qualified,Bad
+DC27,Umkhanyakude,2019,Qualified,Bad
+DC27,Umkhanyakude,2020,Adverse opinion,Bad
+DC27,Umkhanyakude,2021,Disclaimer of opinion,Bad
+DC27,Umkhanyakude,2022,Disclaimer of opinion,Bad
+DC27,Umkhanyakude,2023,Qualified,Bad
+DC27,Umkhanyakude,2024,Qualified,Bad
+DC27,Umkhanyakude,2025,Qualified,Bad
+DC28,King Cetshwayo,2017,Qualified,Bad
+DC28,King Cetshwayo,2018,Qualified,Bad
+DC28,King Cetshwayo,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC28,King Cetshwayo,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC28,King Cetshwayo,2021,Unqualified - No findings,Clean
+DC28,King Cetshwayo,2022,Unqualified - No findings,Clean
+DC28,King Cetshwayo,2023,Unqualified - No findings,Clean
+DC28,King Cetshwayo,2024,Unqualified - No findings,Clean
+DC28,King Cetshwayo,2025,Unqualified - No findings,Clean
+DC29,iLembe,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC29,iLembe,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC29,iLembe,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC29,iLembe,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC29,iLembe,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC29,iLembe,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC29,iLembe,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC29,iLembe,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC29,iLembe,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC3,Overberg,2017,Unqualified - No findings,Clean
+DC3,Overberg,2018,Unqualified - No findings,Clean
+DC3,Overberg,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC3,Overberg,2020,Unqualified - No findings,Clean
+DC3,Overberg,2021,Unqualified - No findings,Clean
+DC3,Overberg,2022,Unqualified - No findings,Clean
+DC3,Overberg,2023,Unqualified - No findings,Clean
+DC3,Overberg,2024,Unqualified - No findings,Clean
+DC3,Overberg,2025,Unqualified - No findings,Clean
+DC30,Gert Sibande,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC30,Gert Sibande,2018,Unqualified - No findings,Clean
+DC30,Gert Sibande,2019,Unqualified - No findings,Clean
+DC30,Gert Sibande,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC30,Gert Sibande,2021,Unqualified - No findings,Clean
+DC30,Gert Sibande,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC30,Gert Sibande,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC30,Gert Sibande,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC30,Gert Sibande,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC31,Nkangala,2017,Unqualified - No findings,Clean
+DC31,Nkangala,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC31,Nkangala,2019,Unqualified - No findings,Clean
+DC31,Nkangala,2020,Unqualified - No findings,Clean
+DC31,Nkangala,2021,Unqualified - No findings,Clean
+DC31,Nkangala,2022,Unqualified - No findings,Clean
+DC31,Nkangala,2023,Unqualified - No findings,Clean
+DC31,Nkangala,2024,Unqualified - No findings,Clean
+DC31,Nkangala,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC32,Ehlanzeni,2017,Unqualified - No findings,Clean
+DC32,Ehlanzeni,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC32,Ehlanzeni,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC32,Ehlanzeni,2020,Unqualified - No findings,Clean
+DC32,Ehlanzeni,2021,Unqualified - No findings,Clean
+DC32,Ehlanzeni,2022,Unqualified - No findings,Clean
+DC32,Ehlanzeni,2023,Unqualified - No findings,Clean
+DC32,Ehlanzeni,2024,Unqualified - No findings,Clean
+DC32,Ehlanzeni,2025,Unqualified - No findings,Clean
+DC33,Mopani,2017,Disclaimer of opinion,Bad
+DC33,Mopani,2018,Adverse opinion,Bad
+DC33,Mopani,2019,Qualified,Bad
+DC33,Mopani,2020,Qualified,Bad
+DC33,Mopani,2021,Disclaimer of opinion,Bad
+DC33,Mopani,2022,Disclaimer of opinion,Bad
+DC33,Mopani,2023,Qualified,Bad
+DC33,Mopani,2024,Qualified,Bad
+DC33,Mopani,2025,Qualified,Bad
+DC34,Vhembe,2017,Disclaimer of opinion,Bad
+DC34,Vhembe,2018,Disclaimer of opinion,Bad
+DC34,Vhembe,2019,Qualified,Bad
+DC34,Vhembe,2020,Qualified,Bad
+DC34,Vhembe,2021,Qualified,Bad
+DC34,Vhembe,2022,Qualified,Bad
+DC34,Vhembe,2023,Qualified,Bad
+DC34,Vhembe,2024,Qualified,Bad
+DC34,Vhembe,2025,Qualified,Bad
+DC35,Capricorn,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC35,Capricorn,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC35,Capricorn,2019,Unqualified - No findings,Clean
+DC35,Capricorn,2020,Unqualified - No findings,Clean
+DC35,Capricorn,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC35,Capricorn,2022,Unqualified - No findings,Clean
+DC35,Capricorn,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC35,Capricorn,2024,Unqualified - No findings,Clean
+DC35,Capricorn,2025,Unqualified - No findings,Clean
+DC36,Waterberg,2017,Qualified,Bad
+DC36,Waterberg,2018,Qualified,Bad
+DC36,Waterberg,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC36,Waterberg,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC36,Waterberg,2021,Unqualified - No findings,Clean
+DC36,Waterberg,2022,Unqualified - No findings,Clean
+DC36,Waterberg,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC36,Waterberg,2024,Unqualified - No findings,Clean
+DC36,Waterberg,2025,Unqualified - No findings,Clean
+DC37,Bojanala Platinum,2017,Disclaimer of opinion,Bad
+DC37,Bojanala Platinum,2018,Disclaimer of opinion,Bad
+DC37,Bojanala Platinum,2019,Outstanding,Outstanding
+DC37,Bojanala Platinum,2020,Qualified,Bad
+DC37,Bojanala Platinum,2021,Outstanding,Outstanding
+DC37,Bojanala Platinum,2022,Qualified,Bad
+DC37,Bojanala Platinum,2023,Qualified,Bad
+DC37,Bojanala Platinum,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC37,Bojanala Platinum,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC38,Ngaka Modiri Molema,2017,Disclaimer of opinion,Bad
+DC38,Ngaka Modiri Molema,2018,Disclaimer of opinion,Bad
+DC38,Ngaka Modiri Molema,2019,Outstanding,Outstanding
+DC38,Ngaka Modiri Molema,2020,Adverse opinion,Bad
+DC38,Ngaka Modiri Molema,2021,Adverse opinion,Bad
+DC38,Ngaka Modiri Molema,2022,Adverse opinion,Bad
+DC38,Ngaka Modiri Molema,2023,Qualified,Bad
+DC38,Ngaka Modiri Molema,2024,Qualified,Bad
+DC38,Ngaka Modiri Molema,2025,Qualified,Bad
+DC39,Dr Ruth Segomotsi Mompati,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC39,Dr Ruth Segomotsi Mompati,2018,Qualified,Bad
+DC39,Dr Ruth Segomotsi Mompati,2019,Disclaimer of opinion,Bad
+DC39,Dr Ruth Segomotsi Mompati,2020,Disclaimer of opinion,Bad
+DC39,Dr Ruth Segomotsi Mompati,2021,Qualified,Bad
+DC39,Dr Ruth Segomotsi Mompati,2022,Qualified,Bad
+DC39,Dr Ruth Segomotsi Mompati,2023,Qualified,Bad
+DC39,Dr Ruth Segomotsi Mompati,2024,Qualified,Bad
+DC39,Dr Ruth Segomotsi Mompati,2025,Qualified,Bad
+DC4,Garden Route,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC4,Garden Route,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC4,Garden Route,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC4,Garden Route,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC4,Garden Route,2021,Unqualified - No findings,Clean
+DC4,Garden Route,2022,Unqualified - No findings,Clean
+DC4,Garden Route,2023,Unqualified - No findings,Clean
+DC4,Garden Route,2024,Unqualified - No findings,Clean
+DC4,Garden Route,2025,Unqualified - No findings,Clean
+DC40,Dr Kenneth Kaunda,2017,Qualified,Bad
+DC40,Dr Kenneth Kaunda,2018,Qualified,Bad
+DC40,Dr Kenneth Kaunda,2019,Qualified,Bad
+DC40,Dr Kenneth Kaunda,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC40,Dr Kenneth Kaunda,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC40,Dr Kenneth Kaunda,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC40,Dr Kenneth Kaunda,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC40,Dr Kenneth Kaunda,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC40,Dr Kenneth Kaunda,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC42,Sedibeng,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC42,Sedibeng,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC42,Sedibeng,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC42,Sedibeng,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC42,Sedibeng,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC42,Sedibeng,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC42,Sedibeng,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC42,Sedibeng,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC42,Sedibeng,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC43,Harry Gwala,2017,Qualified,Bad
+DC43,Harry Gwala,2018,Qualified,Bad
+DC43,Harry Gwala,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC43,Harry Gwala,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC43,Harry Gwala,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC43,Harry Gwala,2022,Qualified,Bad
+DC43,Harry Gwala,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC43,Harry Gwala,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC43,Harry Gwala,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC44,Alfred Nzo,2017,Qualified,Bad
+DC44,Alfred Nzo,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC44,Alfred Nzo,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC44,Alfred Nzo,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC44,Alfred Nzo,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC44,Alfred Nzo,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC44,Alfred Nzo,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC44,Alfred Nzo,2024,Unqualified - No findings,Clean
+DC44,Alfred Nzo,2025,Qualified,Bad
+DC45,John Taolo Gaetsewe,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC45,John Taolo Gaetsewe,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC45,John Taolo Gaetsewe,2019,Unqualified - No findings,Clean
+DC45,John Taolo Gaetsewe,2020,Unqualified - No findings,Clean
+DC45,John Taolo Gaetsewe,2021,Unqualified - No findings,Clean
+DC45,John Taolo Gaetsewe,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC45,John Taolo Gaetsewe,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC45,John Taolo Gaetsewe,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC45,John Taolo Gaetsewe,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC47,Sekhukhune,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC47,Sekhukhune,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC47,Sekhukhune,2019,Qualified,Bad
+DC47,Sekhukhune,2020,Qualified,Bad
+DC47,Sekhukhune,2021,Qualified,Bad
+DC47,Sekhukhune,2022,Qualified,Bad
+DC47,Sekhukhune,2023,Qualified,Bad
+DC47,Sekhukhune,2024,Qualified,Bad
+DC47,Sekhukhune,2025,Qualified,Bad
+DC48,West Rand,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC48,West Rand,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC48,West Rand,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC48,West Rand,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC48,West Rand,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC48,West Rand,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC48,West Rand,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC48,West Rand,2024,Unqualified - No findings,Clean
+DC48,West Rand,2025,Unqualified - No findings,Clean
+DC5,Central Karoo,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC5,Central Karoo,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC5,Central Karoo,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC5,Central Karoo,2020,Unqualified - No findings,Clean
+DC5,Central Karoo,2021,Unqualified - No findings,Clean
+DC5,Central Karoo,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC5,Central Karoo,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC5,Central Karoo,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC5,Central Karoo,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC6,Namakwa,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC6,Namakwa,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC6,Namakwa,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC6,Namakwa,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC6,Namakwa,2021,Unqualified - No findings,Clean
+DC6,Namakwa,2022,Unqualified - No findings,Clean
+DC6,Namakwa,2023,Unqualified - No findings,Clean
+DC6,Namakwa,2024,Unqualified - No findings,Clean
+DC6,Namakwa,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC7,Pixley Ka Seme (NC),2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC7,Pixley Ka Seme (NC),2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC7,Pixley Ka Seme (NC),2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC7,Pixley Ka Seme (NC),2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC7,Pixley Ka Seme (NC),2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC7,Pixley Ka Seme (NC),2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC7,Pixley Ka Seme (NC),2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC7,Pixley Ka Seme (NC),2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC7,Pixley Ka Seme (NC),2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC8,Z F Mgcawu,2017,Unqualified - No findings,Clean
+DC8,Z F Mgcawu,2018,Unqualified - No findings,Clean
+DC8,Z F Mgcawu,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC8,Z F Mgcawu,2020,Unqualified - No findings,Clean
+DC8,Z F Mgcawu,2021,Unqualified - No findings,Clean
+DC8,Z F Mgcawu,2022,Unqualified - No findings,Clean
+DC8,Z F Mgcawu,2023,Unqualified - No findings,Clean
+DC8,Z F Mgcawu,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC8,Z F Mgcawu,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC9,Frances Baard,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC9,Frances Baard,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC9,Frances Baard,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+DC9,Frances Baard,2020,Unqualified - No findings,Clean
+DC9,Frances Baard,2021,Unqualified - No findings,Clean
+DC9,Frances Baard,2022,Unqualified - No findings,Clean
+DC9,Frances Baard,2023,Unqualified - No findings,Clean
+DC9,Frances Baard,2024,Unqualified - No findings,Clean
+DC9,Frances Baard,2025,Unqualified - No findings,Clean
+EC101,Dr Beyers Naude,2017,Disclaimer of opinion,Bad
+EC101,Dr Beyers Naude,2018,Disclaimer of opinion,Bad
+EC101,Dr Beyers Naude,2019,Disclaimer of opinion,Bad
+EC101,Dr Beyers Naude,2020,Qualified,Bad
+EC101,Dr Beyers Naude,2021,Qualified,Bad
+EC101,Dr Beyers Naude,2022,Qualified,Bad
+EC101,Dr Beyers Naude,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC101,Dr Beyers Naude,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC101,Dr Beyers Naude,2025,Qualified,Bad
+EC102,Blue Crane Route,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC102,Blue Crane Route,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC102,Blue Crane Route,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC102,Blue Crane Route,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC102,Blue Crane Route,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC102,Blue Crane Route,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC102,Blue Crane Route,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC102,Blue Crane Route,2024,Qualified,Bad
+EC102,Blue Crane Route,2025,Qualified,Bad
+EC104,Makana,2017,Qualified,Bad
+EC104,Makana,2018,Qualified,Bad
+EC104,Makana,2019,Disclaimer of opinion,Bad
+EC104,Makana,2020,Disclaimer of opinion,Bad
+EC104,Makana,2021,Disclaimer of opinion,Bad
+EC104,Makana,2022,Disclaimer of opinion,Bad
+EC104,Makana,2023,Disclaimer of opinion,Bad
+EC104,Makana,2024,Disclaimer of opinion,Bad
+EC104,Makana,2025,Disclaimer of opinion,Bad
+EC105,Ndlambe,2017,Qualified,Bad
+EC105,Ndlambe,2018,Qualified,Bad
+EC105,Ndlambe,2019,Qualified,Bad
+EC105,Ndlambe,2020,Qualified,Bad
+EC105,Ndlambe,2021,Qualified,Bad
+EC105,Ndlambe,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC105,Ndlambe,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC105,Ndlambe,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC105,Ndlambe,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC106,Sundays River Valley,2017,Qualified,Bad
+EC106,Sundays River Valley,2018,Qualified,Bad
+EC106,Sundays River Valley,2019,Disclaimer of opinion,Bad
+EC106,Sundays River Valley,2020,Disclaimer of opinion,Bad
+EC106,Sundays River Valley,2021,Disclaimer of opinion,Bad
+EC106,Sundays River Valley,2022,Disclaimer of opinion,Bad
+EC106,Sundays River Valley,2023,Disclaimer of opinion,Bad
+EC106,Sundays River Valley,2024,Disclaimer of opinion,Bad
+EC106,Sundays River Valley,2025,Disclaimer of opinion,Bad
+EC108,Kouga,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC108,Kouga,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC108,Kouga,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC108,Kouga,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC108,Kouga,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC108,Kouga,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC108,Kouga,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC108,Kouga,2024,Unqualified - No findings,Clean
+EC108,Kouga,2025,Unqualified - No findings,Clean
+EC109,Kou-Kamma,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC109,Kou-Kamma,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC109,Kou-Kamma,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC109,Kou-Kamma,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC109,Kou-Kamma,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC109,Kou-Kamma,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC109,Kou-Kamma,2023,Qualified,Bad
+EC109,Kou-Kamma,2024,Adverse opinion,Bad
+EC109,Kou-Kamma,2025,Qualified,Bad
+EC121,Mbhashe,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC121,Mbhashe,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC121,Mbhashe,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC121,Mbhashe,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC121,Mbhashe,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC121,Mbhashe,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC121,Mbhashe,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC121,Mbhashe,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC121,Mbhashe,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC122,Mnquma,2017,Disclaimer of opinion,Bad
+EC122,Mnquma,2018,Adverse opinion,Bad
+EC122,Mnquma,2019,Qualified,Bad
+EC122,Mnquma,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC122,Mnquma,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC122,Mnquma,2022,Unqualified - No findings,Clean
+EC122,Mnquma,2023,Unqualified - No findings,Clean
+EC122,Mnquma,2024,Unqualified - No findings,Clean
+EC122,Mnquma,2025,Unqualified - No findings,Clean
+EC123,Great Kei,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC123,Great Kei,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC123,Great Kei,2019,Disclaimer of opinion,Bad
+EC123,Great Kei,2020,Qualified,Bad
+EC123,Great Kei,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC123,Great Kei,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC123,Great Kei,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC123,Great Kei,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC123,Great Kei,2025,Unqualified - No findings,Clean
+EC124,Amahlathi,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC124,Amahlathi,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC124,Amahlathi,2019,Qualified,Bad
+EC124,Amahlathi,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC124,Amahlathi,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC124,Amahlathi,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC124,Amahlathi,2023,Qualified,Bad
+EC124,Amahlathi,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC124,Amahlathi,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC126,Ngqushwa,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC126,Ngqushwa,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC126,Ngqushwa,2019,Qualified,Bad
+EC126,Ngqushwa,2020,Qualified,Bad
+EC126,Ngqushwa,2021,Qualified,Bad
+EC126,Ngqushwa,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC126,Ngqushwa,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC126,Ngqushwa,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC126,Ngqushwa,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC129,Raymond Mhlaba,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC129,Raymond Mhlaba,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC129,Raymond Mhlaba,2019,Qualified,Bad
+EC129,Raymond Mhlaba,2020,Qualified,Bad
+EC129,Raymond Mhlaba,2021,Qualified,Bad
+EC129,Raymond Mhlaba,2022,Qualified,Bad
+EC129,Raymond Mhlaba,2023,Qualified,Bad
+EC129,Raymond Mhlaba,2024,Qualified,Bad
+EC129,Raymond Mhlaba,2025,Qualified,Bad
+EC131,Inxuba Yethemba,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC131,Inxuba Yethemba,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC131,Inxuba Yethemba,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC131,Inxuba Yethemba,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC131,Inxuba Yethemba,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC131,Inxuba Yethemba,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC131,Inxuba Yethemba,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC131,Inxuba Yethemba,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC131,Inxuba Yethemba,2025,Qualified,Bad
+EC135,Vuyisile Mini,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC135,Vuyisile Mini,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC135,Vuyisile Mini,2019,Qualified,Bad
+EC135,Vuyisile Mini,2020,Qualified,Bad
+EC135,Vuyisile Mini,2021,Qualified,Bad
+EC135,Vuyisile Mini,2022,Qualified,Bad
+EC135,Vuyisile Mini,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC135,Vuyisile Mini,2024,Qualified,Bad
+EC135,Vuyisile Mini,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC136,Emalahleni (EC),2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC136,Emalahleni (EC),2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC136,Emalahleni (EC),2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC136,Emalahleni (EC),2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC136,Emalahleni (EC),2021,Qualified,Bad
+EC136,Emalahleni (EC),2022,Qualified,Bad
+EC136,Emalahleni (EC),2023,Qualified,Bad
+EC136,Emalahleni (EC),2024,Qualified,Bad
+EC136,Emalahleni (EC),2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC137,Dr. A.B. Xuma,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC137,Dr. A.B. Xuma,2018,Qualified,Bad
+EC137,Dr. A.B. Xuma,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC137,Dr. A.B. Xuma,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC137,Dr. A.B. Xuma,2021,Qualified,Bad
+EC137,Dr. A.B. Xuma,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC137,Dr. A.B. Xuma,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC137,Dr. A.B. Xuma,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC137,Dr. A.B. Xuma,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC138,Sakhisizwe,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC138,Sakhisizwe,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC138,Sakhisizwe,2019,Qualified,Bad
+EC138,Sakhisizwe,2020,Adverse opinion,Bad
+EC138,Sakhisizwe,2021,Qualified,Bad
+EC138,Sakhisizwe,2022,Qualified,Bad
+EC138,Sakhisizwe,2023,Qualified,Bad
+EC138,Sakhisizwe,2024,Qualified,Bad
+EC138,Sakhisizwe,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC139,Enoch Mgijima,2017,Disclaimer of opinion,Bad
+EC139,Enoch Mgijima,2018,Disclaimer of opinion,Bad
+EC139,Enoch Mgijima,2019,Outstanding,Outstanding
+EC139,Enoch Mgijima,2020,Qualified,Bad
+EC139,Enoch Mgijima,2021,Qualified,Bad
+EC139,Enoch Mgijima,2022,Qualified,Bad
+EC139,Enoch Mgijima,2023,Qualified,Bad
+EC139,Enoch Mgijima,2024,Qualified,Bad
+EC139,Enoch Mgijima,2025,Qualified,Bad
+EC141,Elundini,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC141,Elundini,2018,Adverse opinion,Bad
+EC141,Elundini,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC141,Elundini,2020,Unqualified - No findings,Clean
+EC141,Elundini,2021,Unqualified - No findings,Clean
+EC141,Elundini,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC141,Elundini,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC141,Elundini,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC141,Elundini,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC142,Senqu,2017,Unqualified - No findings,Clean
+EC142,Senqu,2018,Unqualified - No findings,Clean
+EC142,Senqu,2019,Unqualified - No findings,Clean
+EC142,Senqu,2020,Unqualified - No findings,Clean
+EC142,Senqu,2021,Unqualified - No findings,Clean
+EC142,Senqu,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC142,Senqu,2023,Unqualified - No findings,Clean
+EC142,Senqu,2024,Unqualified - No findings,Clean
+EC142,Senqu,2025,Unqualified - No findings,Clean
+EC145,Walter Sisulu,2017,Disclaimer of opinion,Bad
+EC145,Walter Sisulu,2018,Disclaimer of opinion,Bad
+EC145,Walter Sisulu,2019,Disclaimer of opinion,Bad
+EC145,Walter Sisulu,2020,Qualified,Bad
+EC145,Walter Sisulu,2021,Disclaimer of opinion,Bad
+EC145,Walter Sisulu,2022,Adverse opinion,Bad
+EC145,Walter Sisulu,2023,Qualified,Bad
+EC145,Walter Sisulu,2024,Qualified,Bad
+EC145,Walter Sisulu,2025,Qualified,Bad
+EC153,Ngquza Hills,2017,Unqualified - No findings,Clean
+EC153,Ngquza Hills,2018,Qualified,Bad
+EC153,Ngquza Hills,2019,Disclaimer of opinion,Bad
+EC153,Ngquza Hills,2020,Disclaimer of opinion,Bad
+EC153,Ngquza Hills,2021,Qualified,Bad
+EC153,Ngquza Hills,2022,Qualified,Bad
+EC153,Ngquza Hills,2023,Qualified,Bad
+EC153,Ngquza Hills,2024,Qualified,Bad
+EC153,Ngquza Hills,2025,Qualified,Bad
+EC154,Port St Johns,2017,Qualified,Bad
+EC154,Port St Johns,2018,Qualified,Bad
+EC154,Port St Johns,2019,Qualified,Bad
+EC154,Port St Johns,2020,Qualified,Bad
+EC154,Port St Johns,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC154,Port St Johns,2022,Qualified,Bad
+EC154,Port St Johns,2023,Qualified,Bad
+EC154,Port St Johns,2024,Qualified,Bad
+EC154,Port St Johns,2025,Qualified,Bad
+EC155,Nyandeni,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC155,Nyandeni,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC155,Nyandeni,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC155,Nyandeni,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC155,Nyandeni,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC155,Nyandeni,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC155,Nyandeni,2023,Qualified,Bad
+EC155,Nyandeni,2024,Qualified,Bad
+EC155,Nyandeni,2025,Qualified,Bad
+EC156,Kumkani Mhlontlo,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC156,Kumkani Mhlontlo,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC156,Kumkani Mhlontlo,2019,Qualified,Bad
+EC156,Kumkani Mhlontlo,2020,Qualified,Bad
+EC156,Kumkani Mhlontlo,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC156,Kumkani Mhlontlo,2022,Qualified,Bad
+EC156,Kumkani Mhlontlo,2023,Qualified,Bad
+EC156,Kumkani Mhlontlo,2024,Qualified,Bad
+EC156,Kumkani Mhlontlo,2025,Qualified,Bad
+EC157,King Sabata Dalindyebo,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC157,King Sabata Dalindyebo,2018,Qualified,Bad
+EC157,King Sabata Dalindyebo,2019,Qualified,Bad
+EC157,King Sabata Dalindyebo,2020,Qualified,Bad
+EC157,King Sabata Dalindyebo,2021,Qualified,Bad
+EC157,King Sabata Dalindyebo,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC157,King Sabata Dalindyebo,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC157,King Sabata Dalindyebo,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC157,King Sabata Dalindyebo,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC441,Matatiele,2017,Qualified,Bad
+EC441,Matatiele,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC441,Matatiele,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC441,Matatiele,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC441,Matatiele,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC441,Matatiele,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC441,Matatiele,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC441,Matatiele,2024,Qualified,Bad
+EC441,Matatiele,2025,Qualified,Bad
+EC442,Umzimvubu,2017,Qualified,Bad
+EC442,Umzimvubu,2018,Qualified,Bad
+EC442,Umzimvubu,2019,Qualified,Bad
+EC442,Umzimvubu,2020,Qualified,Bad
+EC442,Umzimvubu,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC442,Umzimvubu,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC442,Umzimvubu,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC442,Umzimvubu,2024,Unqualified - No findings,Clean
+EC442,Umzimvubu,2025,Unqualified - No findings,Clean
+EC443,Winnie Madikizela-Mandela,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC443,Winnie Madikizela-Mandela,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC443,Winnie Madikizela-Mandela,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC443,Winnie Madikizela-Mandela,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC443,Winnie Madikizela-Mandela,2021,Unqualified - No findings,Clean
+EC443,Winnie Madikizela-Mandela,2022,Unqualified - No findings,Clean
+EC443,Winnie Madikizela-Mandela,2023,Unqualified - No findings,Clean
+EC443,Winnie Madikizela-Mandela,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC443,Winnie Madikizela-Mandela,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC444,Ntabankulu,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC444,Ntabankulu,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC444,Ntabankulu,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC444,Ntabankulu,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC444,Ntabankulu,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC444,Ntabankulu,2022,Qualified,Bad
+EC444,Ntabankulu,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC444,Ntabankulu,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+EC444,Ntabankulu,2025,Unqualified - No findings,Clean
+EKU,City of Ekurhuleni,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+EKU,City of Ekurhuleni,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+EKU,City of Ekurhuleni,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+EKU,City of Ekurhuleni,2020,Unqualified - No findings,Clean
+EKU,City of Ekurhuleni,2021,Unqualified - No findings,Clean
+EKU,City of Ekurhuleni,2022,Unqualified - No findings,Clean
+EKU,City of Ekurhuleni,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+EKU,City of Ekurhuleni,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+EKU,City of Ekurhuleni,2025,Qualified,Bad
+ETH,eThekwini,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+ETH,eThekwini,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+ETH,eThekwini,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+ETH,eThekwini,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+ETH,eThekwini,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+ETH,eThekwini,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+ETH,eThekwini,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+ETH,eThekwini,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+ETH,eThekwini,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS161,Letsemeng,2017,Disclaimer of opinion,Bad
+FS161,Letsemeng,2018,Qualified,Bad
+FS161,Letsemeng,2019,Qualified,Bad
+FS161,Letsemeng,2020,Qualified,Bad
+FS161,Letsemeng,2021,Qualified,Bad
+FS161,Letsemeng,2022,Qualified,Bad
+FS161,Letsemeng,2023,Qualified,Bad
+FS161,Letsemeng,2024,Qualified,Bad
+FS161,Letsemeng,2025,Qualified,Bad
+FS162,Kopanong,2017,Qualified,Bad
+FS162,Kopanong,2018,Qualified,Bad
+FS162,Kopanong,2019,Outstanding,Outstanding
+FS162,Kopanong,2020,Disclaimer of opinion,Bad
+FS162,Kopanong,2021,Outstanding,Outstanding
+FS162,Kopanong,2022,Qualified,Bad
+FS162,Kopanong,2023,Qualified,Bad
+FS162,Kopanong,2024,Qualified,Bad
+FS162,Kopanong,2025,Qualified,Bad
+FS163,Mohokare,2017,Disclaimer of opinion,Bad
+FS163,Mohokare,2018,Qualified,Bad
+FS163,Mohokare,2019,Qualified,Bad
+FS163,Mohokare,2020,Qualified,Bad
+FS163,Mohokare,2021,Outstanding,Outstanding
+FS163,Mohokare,2022,Qualified,Bad
+FS163,Mohokare,2023,Disclaimer of opinion,Bad
+FS163,Mohokare,2024,Disclaimer of opinion,Bad
+FS163,Mohokare,2025,Disclaimer of opinion,Bad
+FS181,Masilonyana,2017,Disclaimer of opinion,Bad
+FS181,Masilonyana,2018,Outstanding,Outstanding
+FS181,Masilonyana,2019,Outstanding,Outstanding
+FS181,Masilonyana,2020,Outstanding,Outstanding
+FS181,Masilonyana,2021,Outstanding,Outstanding
+FS181,Masilonyana,2022,Disclaimer of opinion,Bad
+FS181,Masilonyana,2023,Disclaimer of opinion,Bad
+FS181,Masilonyana,2024,Disclaimer of opinion,Bad
+FS181,Masilonyana,2025,Disclaimer of opinion,Bad
+FS182,Tokologo,2017,Disclaimer of opinion,Bad
+FS182,Tokologo,2018,Disclaimer of opinion,Bad
+FS182,Tokologo,2019,Outstanding,Outstanding
+FS182,Tokologo,2020,Qualified,Bad
+FS182,Tokologo,2021,Outstanding,Outstanding
+FS182,Tokologo,2022,Disclaimer of opinion,Bad
+FS182,Tokologo,2023,Qualified,Bad
+FS182,Tokologo,2024,Qualified,Bad
+FS182,Tokologo,2025,Qualified,Bad
+FS183,Tswelopele,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS183,Tswelopele,2018,Qualified,Bad
+FS183,Tswelopele,2019,Qualified,Bad
+FS183,Tswelopele,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS183,Tswelopele,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS183,Tswelopele,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS183,Tswelopele,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS183,Tswelopele,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS183,Tswelopele,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS184,Matjhabeng,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS184,Matjhabeng,2018,Qualified,Bad
+FS184,Matjhabeng,2019,Outstanding,Outstanding
+FS184,Matjhabeng,2020,Qualified,Bad
+FS184,Matjhabeng,2021,Qualified,Bad
+FS184,Matjhabeng,2022,Qualified,Bad
+FS184,Matjhabeng,2023,Qualified,Bad
+FS184,Matjhabeng,2024,Qualified,Bad
+FS184,Matjhabeng,2025,Qualified,Bad
+FS185,Nala,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS185,Nala,2018,Qualified,Bad
+FS185,Nala,2019,Disclaimer of opinion,Bad
+FS185,Nala,2020,Qualified,Bad
+FS185,Nala,2021,Outstanding,Outstanding
+FS185,Nala,2022,Qualified,Bad
+FS185,Nala,2023,Qualified,Bad
+FS185,Nala,2024,Qualified,Bad
+FS185,Nala,2025,Outstanding,Outstanding
+FS191,Setsoto,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS191,Setsoto,2018,Qualified,Bad
+FS191,Setsoto,2019,Qualified,Bad
+FS191,Setsoto,2020,Qualified,Bad
+FS191,Setsoto,2021,Qualified,Bad
+FS191,Setsoto,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS191,Setsoto,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS191,Setsoto,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS191,Setsoto,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS192,Dihlabeng,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS192,Dihlabeng,2018,Qualified,Bad
+FS192,Dihlabeng,2019,Qualified,Bad
+FS192,Dihlabeng,2020,Qualified,Bad
+FS192,Dihlabeng,2021,Qualified,Bad
+FS192,Dihlabeng,2022,Qualified,Bad
+FS192,Dihlabeng,2023,Outstanding,Outstanding
+FS192,Dihlabeng,2024,Qualified,Bad
+FS192,Dihlabeng,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS193,Nketoana,2017,Disclaimer of opinion,Bad
+FS193,Nketoana,2018,Qualified,Bad
+FS193,Nketoana,2019,Disclaimer of opinion,Bad
+FS193,Nketoana,2020,Disclaimer of opinion,Bad
+FS193,Nketoana,2021,Outstanding,Outstanding
+FS193,Nketoana,2022,Disclaimer of opinion,Bad
+FS193,Nketoana,2023,Disclaimer of opinion,Bad
+FS193,Nketoana,2024,Disclaimer of opinion,Bad
+FS193,Nketoana,2025,Disclaimer of opinion,Bad
+FS194,Maluti-a-Phofung,2017,Outstanding,Outstanding
+FS194,Maluti-a-Phofung,2018,Outstanding,Outstanding
+FS194,Maluti-a-Phofung,2019,Outstanding,Outstanding
+FS194,Maluti-a-Phofung,2020,Disclaimer of opinion,Bad
+FS194,Maluti-a-Phofung,2021,Outstanding,Outstanding
+FS194,Maluti-a-Phofung,2022,Outstanding,Outstanding
+FS194,Maluti-a-Phofung,2023,Outstanding,Outstanding
+FS194,Maluti-a-Phofung,2024,Disclaimer of opinion,Bad
+FS194,Maluti-a-Phofung,2025,Outstanding,Outstanding
+FS195,Phumelela,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS195,Phumelela,2018,Qualified,Bad
+FS195,Phumelela,2019,Outstanding,Outstanding
+FS195,Phumelela,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS195,Phumelela,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS195,Phumelela,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS195,Phumelela,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS195,Phumelela,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS195,Phumelela,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS196,Mantsopa,2017,Qualified,Bad
+FS196,Mantsopa,2018,Qualified,Bad
+FS196,Mantsopa,2019,Outstanding,Outstanding
+FS196,Mantsopa,2020,Qualified,Bad
+FS196,Mantsopa,2021,Outstanding,Outstanding
+FS196,Mantsopa,2022,Qualified,Bad
+FS196,Mantsopa,2023,Qualified,Bad
+FS196,Mantsopa,2024,Qualified,Bad
+FS196,Mantsopa,2025,Qualified,Bad
+FS201,Moqhaka,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS201,Moqhaka,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS201,Moqhaka,2019,Qualified,Bad
+FS201,Moqhaka,2020,Qualified,Bad
+FS201,Moqhaka,2021,Qualified,Bad
+FS201,Moqhaka,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS201,Moqhaka,2023,Outstanding,Outstanding
+FS201,Moqhaka,2024,Qualified,Bad
+FS201,Moqhaka,2025,Qualified,Bad
+FS203,Ngwathe,2017,Qualified,Bad
+FS203,Ngwathe,2018,Disclaimer of opinion,Bad
+FS203,Ngwathe,2019,Qualified,Bad
+FS203,Ngwathe,2020,Qualified,Bad
+FS203,Ngwathe,2021,Qualified,Bad
+FS203,Ngwathe,2022,Qualified,Bad
+FS203,Ngwathe,2023,Qualified,Bad
+FS203,Ngwathe,2024,Qualified,Bad
+FS203,Ngwathe,2025,Qualified,Bad
+FS204,Metsimaholo,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+FS204,Metsimaholo,2018,Qualified,Bad
+FS204,Metsimaholo,2019,Qualified,Bad
+FS204,Metsimaholo,2020,Qualified,Bad
+FS204,Metsimaholo,2021,Qualified,Bad
+FS204,Metsimaholo,2022,Qualified,Bad
+FS204,Metsimaholo,2023,Qualified,Bad
+FS204,Metsimaholo,2024,Qualified,Bad
+FS204,Metsimaholo,2025,Qualified,Bad
+FS205,Mafube,2017,Disclaimer of opinion,Bad
+FS205,Mafube,2018,Disclaimer of opinion,Bad
+FS205,Mafube,2019,Outstanding,Outstanding
+FS205,Mafube,2020,Qualified,Bad
+FS205,Mafube,2021,Outstanding,Outstanding
+FS205,Mafube,2022,Qualified,Bad
+FS205,Mafube,2023,Outstanding,Outstanding
+FS205,Mafube,2024,Qualified,Bad
+FS205,Mafube,2025,Qualified,Bad
+GT421,Emfuleni,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT421,Emfuleni,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT421,Emfuleni,2019,Outstanding,Outstanding
+GT421,Emfuleni,2020,Qualified,Bad
+GT421,Emfuleni,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT421,Emfuleni,2022,Qualified,Bad
+GT421,Emfuleni,2023,Qualified,Bad
+GT421,Emfuleni,2024,Qualified,Bad
+GT421,Emfuleni,2025,Qualified,Bad
+GT422,Midvaal,2017,Unqualified - No findings,Clean
+GT422,Midvaal,2018,Unqualified - No findings,Clean
+GT422,Midvaal,2019,Unqualified - No findings,Clean
+GT422,Midvaal,2020,Unqualified - No findings,Clean
+GT422,Midvaal,2021,Unqualified - No findings,Clean
+GT422,Midvaal,2022,Unqualified - No findings,Clean
+GT422,Midvaal,2023,Unqualified - No findings,Clean
+GT422,Midvaal,2024,Unqualified - No findings,Clean
+GT422,Midvaal,2025,Unqualified - No findings,Clean
+GT423,Lesedi,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT423,Lesedi,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT423,Lesedi,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT423,Lesedi,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT423,Lesedi,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT423,Lesedi,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT423,Lesedi,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT423,Lesedi,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT423,Lesedi,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT481,Mogale City,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT481,Mogale City,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT481,Mogale City,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT481,Mogale City,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT481,Mogale City,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT481,Mogale City,2022,Qualified,Bad
+GT481,Mogale City,2023,Qualified,Bad
+GT481,Mogale City,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT481,Mogale City,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT484,Merafong City,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT484,Merafong City,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT484,Merafong City,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT484,Merafong City,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT484,Merafong City,2021,Adverse opinion,Bad
+GT484,Merafong City,2022,Disclaimer of opinion,Bad
+GT484,Merafong City,2023,Disclaimer of opinion,Bad
+GT484,Merafong City,2024,Qualified,Bad
+GT484,Merafong City,2025,Qualified,Bad
+GT485,Rand West City,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT485,Rand West City,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT485,Rand West City,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT485,Rand West City,2020,Qualified,Bad
+GT485,Rand West City,2021,Qualified,Bad
+GT485,Rand West City,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT485,Rand West City,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT485,Rand West City,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+GT485,Rand West City,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+JHB,City of Johannesburg,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+JHB,City of Johannesburg,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+JHB,City of Johannesburg,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+JHB,City of Johannesburg,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+JHB,City of Johannesburg,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+JHB,City of Johannesburg,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+JHB,City of Johannesburg,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+JHB,City of Johannesburg,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+JHB,City of Johannesburg,2025,Qualified,Bad
+KZN212,Umdoni,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN212,Umdoni,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN212,Umdoni,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN212,Umdoni,2020,Qualified,Bad
+KZN212,Umdoni,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN212,Umdoni,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN212,Umdoni,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN212,Umdoni,2024,Qualified,Bad
+KZN212,Umdoni,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN213,Umzumbe,2017,Unqualified - No findings,Clean
+KZN213,Umzumbe,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN213,Umzumbe,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN213,Umzumbe,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN213,Umzumbe,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN213,Umzumbe,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN213,Umzumbe,2023,Qualified,Bad
+KZN213,Umzumbe,2024,Adverse opinion,Bad
+KZN213,Umzumbe,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN214,uMuziwabantu,2017,Unqualified - No findings,Clean
+KZN214,uMuziwabantu,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN214,uMuziwabantu,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN214,uMuziwabantu,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN214,uMuziwabantu,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN214,uMuziwabantu,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN214,uMuziwabantu,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN214,uMuziwabantu,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN214,uMuziwabantu,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN216,Ray Nkonyeni,2017,Unqualified - No findings,Clean
+KZN216,Ray Nkonyeni,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN216,Ray Nkonyeni,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN216,Ray Nkonyeni,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN216,Ray Nkonyeni,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN216,Ray Nkonyeni,2022,Unqualified - No findings,Clean
+KZN216,Ray Nkonyeni,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN216,Ray Nkonyeni,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN216,Ray Nkonyeni,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN221,uMshwathi,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN221,uMshwathi,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN221,uMshwathi,2019,Qualified,Bad
+KZN221,uMshwathi,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN221,uMshwathi,2021,Qualified,Bad
+KZN221,uMshwathi,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN221,uMshwathi,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN221,uMshwathi,2024,Unqualified - No findings,Clean
+KZN221,uMshwathi,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN222,uMngeni,2017,Qualified,Bad
+KZN222,uMngeni,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN222,uMngeni,2019,Qualified,Bad
+KZN222,uMngeni,2020,Qualified,Bad
+KZN222,uMngeni,2021,Qualified,Bad
+KZN222,uMngeni,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN222,uMngeni,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN222,uMngeni,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN222,uMngeni,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN223,Mpofana,2017,Qualified,Bad
+KZN223,Mpofana,2018,Disclaimer of opinion,Bad
+KZN223,Mpofana,2019,Disclaimer of opinion,Bad
+KZN223,Mpofana,2020,Qualified,Bad
+KZN223,Mpofana,2021,Qualified,Bad
+KZN223,Mpofana,2022,Qualified,Bad
+KZN223,Mpofana,2023,Qualified,Bad
+KZN223,Mpofana,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN223,Mpofana,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN224,Impendle,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN224,Impendle,2018,Qualified,Bad
+KZN224,Impendle,2019,Qualified,Bad
+KZN224,Impendle,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN224,Impendle,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN224,Impendle,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN224,Impendle,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN224,Impendle,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN224,Impendle,2025,Adverse opinion,Bad
+KZN225,Msunduzi,2017,Disclaimer of opinion,Bad
+KZN225,Msunduzi,2018,Adverse opinion,Bad
+KZN225,Msunduzi,2019,Qualified,Bad
+KZN225,Msunduzi,2020,Qualified,Bad
+KZN225,Msunduzi,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN225,Msunduzi,2022,Qualified,Bad
+KZN225,Msunduzi,2023,Qualified,Bad
+KZN225,Msunduzi,2024,Qualified,Bad
+KZN225,Msunduzi,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN226,Mkhambathini,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN226,Mkhambathini,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN226,Mkhambathini,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN226,Mkhambathini,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN226,Mkhambathini,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN226,Mkhambathini,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN226,Mkhambathini,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN226,Mkhambathini,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN226,Mkhambathini,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN227,Richmond,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN227,Richmond,2018,Adverse opinion,Bad
+KZN227,Richmond,2019,Qualified,Bad
+KZN227,Richmond,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN227,Richmond,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN227,Richmond,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN227,Richmond,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN227,Richmond,2024,Unqualified - No findings,Clean
+KZN227,Richmond,2025,Unqualified - No findings,Clean
+KZN235,Okhahlamba,2017,Unqualified - No findings,Clean
+KZN235,Okhahlamba,2018,Unqualified - No findings,Clean
+KZN235,Okhahlamba,2019,Unqualified - No findings,Clean
+KZN235,Okhahlamba,2020,Unqualified - No findings,Clean
+KZN235,Okhahlamba,2021,Unqualified - No findings,Clean
+KZN235,Okhahlamba,2022,Unqualified - No findings,Clean
+KZN235,Okhahlamba,2023,Unqualified - No findings,Clean
+KZN235,Okhahlamba,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN235,Okhahlamba,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN237,Inkosi Langalibalele,2017,Disclaimer of opinion,Bad
+KZN237,Inkosi Langalibalele,2018,Adverse opinion,Bad
+KZN237,Inkosi Langalibalele,2019,Outstanding,Outstanding
+KZN237,Inkosi Langalibalele,2020,Disclaimer of opinion,Bad
+KZN237,Inkosi Langalibalele,2021,Disclaimer of opinion,Bad
+KZN237,Inkosi Langalibalele,2022,Qualified,Bad
+KZN237,Inkosi Langalibalele,2023,Qualified,Bad
+KZN237,Inkosi Langalibalele,2024,Qualified,Bad
+KZN237,Inkosi Langalibalele,2025,Qualified,Bad
+KZN238,Alfred Duma,2017,Qualified,Bad
+KZN238,Alfred Duma,2018,Qualified,Bad
+KZN238,Alfred Duma,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN238,Alfred Duma,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN238,Alfred Duma,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN238,Alfred Duma,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN238,Alfred Duma,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN238,Alfred Duma,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN238,Alfred Duma,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN241,Endumeni,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN241,Endumeni,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN241,Endumeni,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN241,Endumeni,2020,Qualified,Bad
+KZN241,Endumeni,2021,Qualified,Bad
+KZN241,Endumeni,2022,Qualified,Bad
+KZN241,Endumeni,2023,Qualified,Bad
+KZN241,Endumeni,2024,Disclaimer of opinion,Bad
+KZN241,Endumeni,2025,Qualified,Bad
+KZN242,Nquthu,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN242,Nquthu,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN242,Nquthu,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN242,Nquthu,2020,Disclaimer of opinion,Bad
+KZN242,Nquthu,2021,Disclaimer of opinion,Bad
+KZN242,Nquthu,2022,Qualified,Bad
+KZN242,Nquthu,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN242,Nquthu,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN242,Nquthu,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN244,Msinga,2017,Qualified,Bad
+KZN244,Msinga,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN244,Msinga,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN244,Msinga,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN244,Msinga,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN244,Msinga,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN244,Msinga,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN244,Msinga,2024,Unqualified - No findings,Clean
+KZN244,Msinga,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN245,Umvoti,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN245,Umvoti,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN245,Umvoti,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN245,Umvoti,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN245,Umvoti,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN245,Umvoti,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN245,Umvoti,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN245,Umvoti,2024,Unqualified - No findings,Clean
+KZN245,Umvoti,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN252,Newcastle,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN252,Newcastle,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN252,Newcastle,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN252,Newcastle,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN252,Newcastle,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN252,Newcastle,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN252,Newcastle,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN252,Newcastle,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN252,Newcastle,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN253,Emadlangeni,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN253,Emadlangeni,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN253,Emadlangeni,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN253,Emadlangeni,2020,Qualified,Bad
+KZN253,Emadlangeni,2021,Qualified,Bad
+KZN253,Emadlangeni,2022,Qualified,Bad
+KZN253,Emadlangeni,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN253,Emadlangeni,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN253,Emadlangeni,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN254,Dannhauser,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN254,Dannhauser,2018,Qualified,Bad
+KZN254,Dannhauser,2019,Qualified,Bad
+KZN254,Dannhauser,2020,Qualified,Bad
+KZN254,Dannhauser,2021,Qualified,Bad
+KZN254,Dannhauser,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN254,Dannhauser,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN254,Dannhauser,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN254,Dannhauser,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN261,eDumbe,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN261,eDumbe,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN261,eDumbe,2019,Qualified,Bad
+KZN261,eDumbe,2020,Qualified,Bad
+KZN261,eDumbe,2021,Qualified,Bad
+KZN261,eDumbe,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN261,eDumbe,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN261,eDumbe,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN261,eDumbe,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN262,uPhongolo,2017,Qualified,Bad
+KZN262,uPhongolo,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN262,uPhongolo,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN262,uPhongolo,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN262,uPhongolo,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN262,uPhongolo,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN262,uPhongolo,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN262,uPhongolo,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN262,uPhongolo,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN263,Abaqulusi,2017,Qualified,Bad
+KZN263,Abaqulusi,2018,Qualified,Bad
+KZN263,Abaqulusi,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN263,Abaqulusi,2020,Qualified,Bad
+KZN263,Abaqulusi,2021,Qualified,Bad
+KZN263,Abaqulusi,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN263,Abaqulusi,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN263,Abaqulusi,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN263,Abaqulusi,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN265,Nongoma,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN265,Nongoma,2018,Adverse opinion,Bad
+KZN265,Nongoma,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN265,Nongoma,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN265,Nongoma,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN265,Nongoma,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN265,Nongoma,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN265,Nongoma,2024,Qualified,Bad
+KZN265,Nongoma,2025,Qualified,Bad
+KZN266,Ulundi,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN266,Ulundi,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN266,Ulundi,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN266,Ulundi,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN266,Ulundi,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN266,Ulundi,2022,Qualified,Bad
+KZN266,Ulundi,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN266,Ulundi,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN266,Ulundi,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN271,Umhlabuyalingana,2017,Unqualified - No findings,Clean
+KZN271,Umhlabuyalingana,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN271,Umhlabuyalingana,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN271,Umhlabuyalingana,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN271,Umhlabuyalingana,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN271,Umhlabuyalingana,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN271,Umhlabuyalingana,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN271,Umhlabuyalingana,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN271,Umhlabuyalingana,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN272,Jozini,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN272,Jozini,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN272,Jozini,2019,Qualified,Bad
+KZN272,Jozini,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN272,Jozini,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN272,Jozini,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN272,Jozini,2023,Qualified,Bad
+KZN272,Jozini,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN272,Jozini,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN275,Mtubatuba,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN275,Mtubatuba,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN275,Mtubatuba,2019,Qualified,Bad
+KZN275,Mtubatuba,2020,Qualified,Bad
+KZN275,Mtubatuba,2021,Qualified,Bad
+KZN275,Mtubatuba,2022,Qualified,Bad
+KZN275,Mtubatuba,2023,Qualified,Bad
+KZN275,Mtubatuba,2024,Qualified,Bad
+KZN275,Mtubatuba,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN276,Hlabisa Big Five,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN276,Hlabisa Big Five,2018,Qualified,Bad
+KZN276,Hlabisa Big Five,2019,Qualified,Bad
+KZN276,Hlabisa Big Five,2020,Qualified,Bad
+KZN276,Hlabisa Big Five,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN276,Hlabisa Big Five,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN276,Hlabisa Big Five,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN276,Hlabisa Big Five,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN276,Hlabisa Big Five,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN281,Mfolozi,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN281,Mfolozi,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN281,Mfolozi,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN281,Mfolozi,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN281,Mfolozi,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN281,Mfolozi,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN281,Mfolozi,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN281,Mfolozi,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN281,Mfolozi,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN282,uMhlathuze,2017,Unqualified - No findings,Clean
+KZN282,uMhlathuze,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN282,uMhlathuze,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN282,uMhlathuze,2020,Unqualified - No findings,Clean
+KZN282,uMhlathuze,2021,Unqualified - No findings,Clean
+KZN282,uMhlathuze,2022,Unqualified - No findings,Clean
+KZN282,uMhlathuze,2023,Unqualified - No findings,Clean
+KZN282,uMhlathuze,2024,Unqualified - No findings,Clean
+KZN282,uMhlathuze,2025,Unqualified - No findings,Clean
+KZN284,uMlalazi,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN284,uMlalazi,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN284,uMlalazi,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN284,uMlalazi,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN284,uMlalazi,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN284,uMlalazi,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN284,uMlalazi,2023,Unqualified - No findings,Clean
+KZN284,uMlalazi,2024,Unqualified - No findings,Clean
+KZN284,uMlalazi,2025,Unqualified - No findings,Clean
+KZN285,Mthonjaneni,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN285,Mthonjaneni,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN285,Mthonjaneni,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN285,Mthonjaneni,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN285,Mthonjaneni,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN285,Mthonjaneni,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN285,Mthonjaneni,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN285,Mthonjaneni,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN285,Mthonjaneni,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN286,Nkandla,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN286,Nkandla,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN286,Nkandla,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN286,Nkandla,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN286,Nkandla,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN286,Nkandla,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN286,Nkandla,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN286,Nkandla,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN286,Nkandla,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN291,Mandeni,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN291,Mandeni,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN291,Mandeni,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN291,Mandeni,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN291,Mandeni,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN291,Mandeni,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN291,Mandeni,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN291,Mandeni,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN291,Mandeni,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN292,KwaDukuza,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN292,KwaDukuza,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN292,KwaDukuza,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN292,KwaDukuza,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN292,KwaDukuza,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN292,KwaDukuza,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN292,KwaDukuza,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN292,KwaDukuza,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN292,KwaDukuza,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN293,Ndwedwe,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN293,Ndwedwe,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN293,Ndwedwe,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN293,Ndwedwe,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN293,Ndwedwe,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN293,Ndwedwe,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN293,Ndwedwe,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN293,Ndwedwe,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN293,Ndwedwe,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN294,Maphumulo,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN294,Maphumulo,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN294,Maphumulo,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN294,Maphumulo,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN294,Maphumulo,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN294,Maphumulo,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN294,Maphumulo,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN294,Maphumulo,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN294,Maphumulo,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN433,Greater Kokstad,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN433,Greater Kokstad,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN433,Greater Kokstad,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN433,Greater Kokstad,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN433,Greater Kokstad,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN433,Greater Kokstad,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN433,Greater Kokstad,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN433,Greater Kokstad,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN433,Greater Kokstad,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN434,Johannes Phumani Phungula,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN434,Johannes Phumani Phungula,2018,Qualified,Bad
+KZN434,Johannes Phumani Phungula,2019,Qualified,Bad
+KZN434,Johannes Phumani Phungula,2020,Qualified,Bad
+KZN434,Johannes Phumani Phungula,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN434,Johannes Phumani Phungula,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN434,Johannes Phumani Phungula,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN434,Johannes Phumani Phungula,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN434,Johannes Phumani Phungula,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN435,Umzimkhulu,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN435,Umzimkhulu,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN435,Umzimkhulu,2019,Qualified,Bad
+KZN435,Umzimkhulu,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN435,Umzimkhulu,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN435,Umzimkhulu,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN435,Umzimkhulu,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN435,Umzimkhulu,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN435,Umzimkhulu,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN436,Dr Nkosazana Dlamini Zuma,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN436,Dr Nkosazana Dlamini Zuma,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN436,Dr Nkosazana Dlamini Zuma,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN436,Dr Nkosazana Dlamini Zuma,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN436,Dr Nkosazana Dlamini Zuma,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN436,Dr Nkosazana Dlamini Zuma,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN436,Dr Nkosazana Dlamini Zuma,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN436,Dr Nkosazana Dlamini Zuma,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+KZN436,Dr Nkosazana Dlamini Zuma,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM331,Greater Giyani,2017,Adverse opinion,Bad
+LIM331,Greater Giyani,2018,Qualified,Bad
+LIM331,Greater Giyani,2019,Qualified,Bad
+LIM331,Greater Giyani,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM331,Greater Giyani,2021,Qualified,Bad
+LIM331,Greater Giyani,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM331,Greater Giyani,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM331,Greater Giyani,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM331,Greater Giyani,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM332,Greater Letaba,2017,Qualified,Bad
+LIM332,Greater Letaba,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM332,Greater Letaba,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM332,Greater Letaba,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM332,Greater Letaba,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM332,Greater Letaba,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM332,Greater Letaba,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM332,Greater Letaba,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM332,Greater Letaba,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM333,Greater Tzaneen,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM333,Greater Tzaneen,2018,Qualified,Bad
+LIM333,Greater Tzaneen,2019,Qualified,Bad
+LIM333,Greater Tzaneen,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM333,Greater Tzaneen,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM333,Greater Tzaneen,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM333,Greater Tzaneen,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM333,Greater Tzaneen,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM333,Greater Tzaneen,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM334,Ba-Phalaborwa,2017,Disclaimer of opinion,Bad
+LIM334,Ba-Phalaborwa,2018,Qualified,Bad
+LIM334,Ba-Phalaborwa,2019,Qualified,Bad
+LIM334,Ba-Phalaborwa,2020,Qualified,Bad
+LIM334,Ba-Phalaborwa,2021,Qualified,Bad
+LIM334,Ba-Phalaborwa,2022,Qualified,Bad
+LIM334,Ba-Phalaborwa,2023,Qualified,Bad
+LIM334,Ba-Phalaborwa,2024,Qualified,Bad
+LIM334,Ba-Phalaborwa,2025,Qualified,Bad
+LIM335,Maruleng,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM335,Maruleng,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM335,Maruleng,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM335,Maruleng,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM335,Maruleng,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM335,Maruleng,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM335,Maruleng,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM335,Maruleng,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM335,Maruleng,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM341,Musina,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM341,Musina,2018,Qualified,Bad
+LIM341,Musina,2019,Qualified,Bad
+LIM341,Musina,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM341,Musina,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM341,Musina,2022,Qualified,Bad
+LIM341,Musina,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM341,Musina,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM341,Musina,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM343,Thulamela,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM343,Thulamela,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM343,Thulamela,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM343,Thulamela,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM343,Thulamela,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM343,Thulamela,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM343,Thulamela,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM343,Thulamela,2024,Qualified,Bad
+LIM343,Thulamela,2025,Qualified,Bad
+LIM344,Makhado,2017,Adverse opinion,Bad
+LIM344,Makhado,2018,Qualified,Bad
+LIM344,Makhado,2019,Qualified,Bad
+LIM344,Makhado,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM344,Makhado,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM344,Makhado,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM344,Makhado,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM344,Makhado,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM344,Makhado,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM345,Collins Chabane,2017,Qualified,Bad
+LIM345,Collins Chabane,2018,Disclaimer of opinion,Bad
+LIM345,Collins Chabane,2019,Qualified,Bad
+LIM345,Collins Chabane,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM345,Collins Chabane,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM345,Collins Chabane,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM345,Collins Chabane,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM345,Collins Chabane,2024,Qualified,Bad
+LIM345,Collins Chabane,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM351,Blouberg,2017,Qualified,Bad
+LIM351,Blouberg,2018,Qualified,Bad
+LIM351,Blouberg,2019,Qualified,Bad
+LIM351,Blouberg,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM351,Blouberg,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM351,Blouberg,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM351,Blouberg,2023,Qualified,Bad
+LIM351,Blouberg,2024,Qualified,Bad
+LIM351,Blouberg,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM353,Molemole,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM353,Molemole,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM353,Molemole,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM353,Molemole,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM353,Molemole,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM353,Molemole,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM353,Molemole,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM353,Molemole,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM353,Molemole,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM354,Polokwane,2017,Qualified,Bad
+LIM354,Polokwane,2018,Qualified,Bad
+LIM354,Polokwane,2019,Outstanding,Outstanding
+LIM354,Polokwane,2020,Qualified,Bad
+LIM354,Polokwane,2021,Qualified,Bad
+LIM354,Polokwane,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM354,Polokwane,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM354,Polokwane,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM354,Polokwane,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM355,Lepelle-Nkumpi,2017,Qualified,Bad
+LIM355,Lepelle-Nkumpi,2018,Qualified,Bad
+LIM355,Lepelle-Nkumpi,2019,Qualified,Bad
+LIM355,Lepelle-Nkumpi,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM355,Lepelle-Nkumpi,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM355,Lepelle-Nkumpi,2022,Qualified,Bad
+LIM355,Lepelle-Nkumpi,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM355,Lepelle-Nkumpi,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM355,Lepelle-Nkumpi,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM361,Thabazimbi,2017,Disclaimer of opinion,Bad
+LIM361,Thabazimbi,2018,Disclaimer of opinion,Bad
+LIM361,Thabazimbi,2019,Outstanding,Outstanding
+LIM361,Thabazimbi,2020,Qualified,Bad
+LIM361,Thabazimbi,2021,Qualified,Bad
+LIM361,Thabazimbi,2022,Qualified,Bad
+LIM361,Thabazimbi,2023,Qualified,Bad
+LIM361,Thabazimbi,2024,Disclaimer of opinion,Bad
+LIM361,Thabazimbi,2025,Qualified,Bad
+LIM362,Lephalale,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM362,Lephalale,2018,Qualified,Bad
+LIM362,Lephalale,2019,Qualified,Bad
+LIM362,Lephalale,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM362,Lephalale,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM362,Lephalale,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM362,Lephalale,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM362,Lephalale,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM362,Lephalale,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM366,Bela Bela,2017,Qualified,Bad
+LIM366,Bela Bela,2018,Qualified,Bad
+LIM366,Bela Bela,2019,Qualified,Bad
+LIM366,Bela Bela,2020,Qualified,Bad
+LIM366,Bela Bela,2021,Outstanding,Outstanding
+LIM366,Bela Bela,2022,Qualified,Bad
+LIM366,Bela Bela,2023,Qualified,Bad
+LIM366,Bela Bela,2024,Qualified,Bad
+LIM366,Bela Bela,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM367,Mogalakwena,2017,Adverse opinion,Bad
+LIM367,Mogalakwena,2018,Adverse opinion,Bad
+LIM367,Mogalakwena,2019,Outstanding,Outstanding
+LIM367,Mogalakwena,2020,Adverse opinion,Bad
+LIM367,Mogalakwena,2021,Qualified,Bad
+LIM367,Mogalakwena,2022,Qualified,Bad
+LIM367,Mogalakwena,2023,Qualified,Bad
+LIM367,Mogalakwena,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM367,Mogalakwena,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM368,Modimolle-Mookgopong,2017,Disclaimer of opinion,Bad
+LIM368,Modimolle-Mookgopong,2018,Disclaimer of opinion,Bad
+LIM368,Modimolle-Mookgopong,2019,Disclaimer of opinion,Bad
+LIM368,Modimolle-Mookgopong,2020,Qualified,Bad
+LIM368,Modimolle-Mookgopong,2021,Qualified,Bad
+LIM368,Modimolle-Mookgopong,2022,Qualified,Bad
+LIM368,Modimolle-Mookgopong,2023,Adverse opinion,Bad
+LIM368,Modimolle-Mookgopong,2024,Qualified,Bad
+LIM368,Modimolle-Mookgopong,2025,Qualified,Bad
+LIM471,Ephraim Mogale,2017,Qualified,Bad
+LIM471,Ephraim Mogale,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM471,Ephraim Mogale,2019,Qualified,Bad
+LIM471,Ephraim Mogale,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM471,Ephraim Mogale,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM471,Ephraim Mogale,2022,Qualified,Bad
+LIM471,Ephraim Mogale,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM471,Ephraim Mogale,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM471,Ephraim Mogale,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM472,Elias Motsoaledi,2017,Qualified,Bad
+LIM472,Elias Motsoaledi,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM472,Elias Motsoaledi,2019,Qualified,Bad
+LIM472,Elias Motsoaledi,2020,Qualified,Bad
+LIM472,Elias Motsoaledi,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM472,Elias Motsoaledi,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM472,Elias Motsoaledi,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM472,Elias Motsoaledi,2024,Qualified,Bad
+LIM472,Elias Motsoaledi,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM473,Makhuduthamaga,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM473,Makhuduthamaga,2018,Qualified,Bad
+LIM473,Makhuduthamaga,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM473,Makhuduthamaga,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM473,Makhuduthamaga,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM473,Makhuduthamaga,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM473,Makhuduthamaga,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM473,Makhuduthamaga,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM473,Makhuduthamaga,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM476,Tubatse Fetakgomo,2017,Qualified,Bad
+LIM476,Tubatse Fetakgomo,2018,Qualified,Bad
+LIM476,Tubatse Fetakgomo,2019,Qualified,Bad
+LIM476,Tubatse Fetakgomo,2020,Qualified,Bad
+LIM476,Tubatse Fetakgomo,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM476,Tubatse Fetakgomo,2022,Qualified,Bad
+LIM476,Tubatse Fetakgomo,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM476,Tubatse Fetakgomo,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+LIM476,Tubatse Fetakgomo,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+MAN,Mangaung,2017,Qualified,Bad
+MAN,Mangaung,2018,Qualified,Bad
+MAN,Mangaung,2019,Qualified,Bad
+MAN,Mangaung,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+MAN,Mangaung,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+MAN,Mangaung,2022,Qualified,Bad
+MAN,Mangaung,2023,Qualified,Bad
+MAN,Mangaung,2024,Qualified,Bad
+MAN,Mangaung,2025,Qualified,Bad
+MP301,Albert Luthuli,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP301,Albert Luthuli,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP301,Albert Luthuli,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP301,Albert Luthuli,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP301,Albert Luthuli,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP301,Albert Luthuli,2022,Qualified,Bad
+MP301,Albert Luthuli,2023,Qualified,Bad
+MP301,Albert Luthuli,2024,Qualified,Bad
+MP301,Albert Luthuli,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP302,Msukaligwa,2017,Qualified,Bad
+MP302,Msukaligwa,2018,Adverse opinion,Bad
+MP302,Msukaligwa,2019,Adverse opinion,Bad
+MP302,Msukaligwa,2020,Adverse opinion,Bad
+MP302,Msukaligwa,2021,Qualified,Bad
+MP302,Msukaligwa,2022,Qualified,Bad
+MP302,Msukaligwa,2023,Qualified,Bad
+MP302,Msukaligwa,2024,Qualified,Bad
+MP302,Msukaligwa,2025,Qualified,Bad
+MP303,Mkhondo,2017,Qualified,Bad
+MP303,Mkhondo,2018,Qualified,Bad
+MP303,Mkhondo,2019,Qualified,Bad
+MP303,Mkhondo,2020,Qualified,Bad
+MP303,Mkhondo,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP303,Mkhondo,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP303,Mkhondo,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP303,Mkhondo,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP303,Mkhondo,2025,Qualified,Bad
+MP304,Pixley Ka Seme (MP),2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP304,Pixley Ka Seme (MP),2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP304,Pixley Ka Seme (MP),2019,Disclaimer of opinion,Bad
+MP304,Pixley Ka Seme (MP),2020,Disclaimer of opinion,Bad
+MP304,Pixley Ka Seme (MP),2021,Qualified,Bad
+MP304,Pixley Ka Seme (MP),2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP304,Pixley Ka Seme (MP),2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP304,Pixley Ka Seme (MP),2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP304,Pixley Ka Seme (MP),2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP305,Lekwa,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP305,Lekwa,2018,Qualified,Bad
+MP305,Lekwa,2019,Disclaimer of opinion,Bad
+MP305,Lekwa,2020,Disclaimer of opinion,Bad
+MP305,Lekwa,2021,Disclaimer of opinion,Bad
+MP305,Lekwa,2022,Disclaimer of opinion,Bad
+MP305,Lekwa,2023,Qualified,Bad
+MP305,Lekwa,2024,Qualified,Bad
+MP305,Lekwa,2025,Qualified,Bad
+MP306,Dipaleseng,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP306,Dipaleseng,2018,Qualified,Bad
+MP306,Dipaleseng,2019,Disclaimer of opinion,Bad
+MP306,Dipaleseng,2020,Disclaimer of opinion,Bad
+MP306,Dipaleseng,2021,Disclaimer of opinion,Bad
+MP306,Dipaleseng,2022,Qualified,Bad
+MP306,Dipaleseng,2023,Qualified,Bad
+MP306,Dipaleseng,2024,Qualified,Bad
+MP306,Dipaleseng,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP307,Govan Mbeki,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP307,Govan Mbeki,2018,Disclaimer of opinion,Bad
+MP307,Govan Mbeki,2019,Outstanding,Outstanding
+MP307,Govan Mbeki,2020,Disclaimer of opinion,Bad
+MP307,Govan Mbeki,2021,Qualified,Bad
+MP307,Govan Mbeki,2022,Qualified,Bad
+MP307,Govan Mbeki,2023,Qualified,Bad
+MP307,Govan Mbeki,2024,Qualified,Bad
+MP307,Govan Mbeki,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP311,Victor Khanye,2017,Qualified,Bad
+MP311,Victor Khanye,2018,Qualified,Bad
+MP311,Victor Khanye,2019,Disclaimer of opinion,Bad
+MP311,Victor Khanye,2020,Qualified,Bad
+MP311,Victor Khanye,2021,Qualified,Bad
+MP311,Victor Khanye,2022,Qualified,Bad
+MP311,Victor Khanye,2023,Qualified,Bad
+MP311,Victor Khanye,2024,Qualified,Bad
+MP311,Victor Khanye,2025,Qualified,Bad
+MP312,Emalahleni (MP),2017,Qualified,Bad
+MP312,Emalahleni (MP),2018,Qualified,Bad
+MP312,Emalahleni (MP),2019,Qualified,Bad
+MP312,Emalahleni (MP),2020,Qualified,Bad
+MP312,Emalahleni (MP),2021,Qualified,Bad
+MP312,Emalahleni (MP),2022,Qualified,Bad
+MP312,Emalahleni (MP),2023,Qualified,Bad
+MP312,Emalahleni (MP),2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP312,Emalahleni (MP),2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP313,Steve Tshwete,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP313,Steve Tshwete,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP313,Steve Tshwete,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP313,Steve Tshwete,2020,Unqualified - No findings,Clean
+MP313,Steve Tshwete,2021,Unqualified - No findings,Clean
+MP313,Steve Tshwete,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP313,Steve Tshwete,2023,Qualified,Bad
+MP313,Steve Tshwete,2024,Qualified,Bad
+MP313,Steve Tshwete,2025,Qualified,Bad
+MP314,Emakhazeni,2017,Qualified,Bad
+MP314,Emakhazeni,2018,Qualified,Bad
+MP314,Emakhazeni,2019,Adverse opinion,Bad
+MP314,Emakhazeni,2020,Adverse opinion,Bad
+MP314,Emakhazeni,2021,Adverse opinion,Bad
+MP314,Emakhazeni,2022,Adverse opinion,Bad
+MP314,Emakhazeni,2023,Adverse opinion,Bad
+MP314,Emakhazeni,2024,Qualified,Bad
+MP314,Emakhazeni,2025,Qualified,Bad
+MP315,Thembisile Hani,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP315,Thembisile Hani,2018,Qualified,Bad
+MP315,Thembisile Hani,2019,Qualified,Bad
+MP315,Thembisile Hani,2020,Qualified,Bad
+MP315,Thembisile Hani,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP315,Thembisile Hani,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP315,Thembisile Hani,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP315,Thembisile Hani,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP315,Thembisile Hani,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP316,Dr J.S. Moroka,2017,Qualified,Bad
+MP316,Dr J.S. Moroka,2018,Adverse opinion,Bad
+MP316,Dr J.S. Moroka,2019,Outstanding,Outstanding
+MP316,Dr J.S. Moroka,2020,Disclaimer of opinion,Bad
+MP316,Dr J.S. Moroka,2021,Disclaimer of opinion,Bad
+MP316,Dr J.S. Moroka,2022,Qualified,Bad
+MP316,Dr J.S. Moroka,2023,Qualified,Bad
+MP316,Dr J.S. Moroka,2024,Qualified,Bad
+MP316,Dr J.S. Moroka,2025,Qualified,Bad
+MP321,Thaba Chweu,2017,Disclaimer of opinion,Bad
+MP321,Thaba Chweu,2018,Qualified,Bad
+MP321,Thaba Chweu,2019,Qualified,Bad
+MP321,Thaba Chweu,2020,Qualified,Bad
+MP321,Thaba Chweu,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP321,Thaba Chweu,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP321,Thaba Chweu,2023,Qualified,Bad
+MP321,Thaba Chweu,2024,Qualified,Bad
+MP321,Thaba Chweu,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP324,Nkomazi,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP324,Nkomazi,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP324,Nkomazi,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP324,Nkomazi,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP324,Nkomazi,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP324,Nkomazi,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP324,Nkomazi,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP324,Nkomazi,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP324,Nkomazi,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP325,Bushbuckridge,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP325,Bushbuckridge,2018,Qualified,Bad
+MP325,Bushbuckridge,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP325,Bushbuckridge,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP325,Bushbuckridge,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP325,Bushbuckridge,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP325,Bushbuckridge,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP325,Bushbuckridge,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP325,Bushbuckridge,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP326,City of Mbombela,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP326,City of Mbombela,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP326,City of Mbombela,2019,Qualified,Bad
+MP326,City of Mbombela,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP326,City of Mbombela,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP326,City of Mbombela,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP326,City of Mbombela,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP326,City of Mbombela,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+MP326,City of Mbombela,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC061,Richtersveld,2017,Qualified,Bad
+NC061,Richtersveld,2018,Qualified,Bad
+NC061,Richtersveld,2019,Qualified,Bad
+NC061,Richtersveld,2020,Qualified,Bad
+NC061,Richtersveld,2021,Qualified,Bad
+NC061,Richtersveld,2022,Qualified,Bad
+NC061,Richtersveld,2023,Qualified,Bad
+NC061,Richtersveld,2024,Qualified,Bad
+NC061,Richtersveld,2025,Qualified,Bad
+NC062,Nama Khoi,2017,Qualified,Bad
+NC062,Nama Khoi,2018,Qualified,Bad
+NC062,Nama Khoi,2019,Qualified,Bad
+NC062,Nama Khoi,2020,Qualified,Bad
+NC062,Nama Khoi,2021,Outstanding,Outstanding
+NC062,Nama Khoi,2022,Qualified,Bad
+NC062,Nama Khoi,2023,Qualified,Bad
+NC062,Nama Khoi,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC062,Nama Khoi,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC064,Kamiesberg,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC064,Kamiesberg,2018,Qualified,Bad
+NC064,Kamiesberg,2019,Disclaimer of opinion,Bad
+NC064,Kamiesberg,2020,Qualified,Bad
+NC064,Kamiesberg,2021,Qualified,Bad
+NC064,Kamiesberg,2022,Qualified,Bad
+NC064,Kamiesberg,2023,Qualified,Bad
+NC064,Kamiesberg,2024,Qualified,Bad
+NC064,Kamiesberg,2025,Disclaimer of opinion,Bad
+NC065,Hantam,2017,Qualified,Bad
+NC065,Hantam,2018,Qualified,Bad
+NC065,Hantam,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC065,Hantam,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC065,Hantam,2021,Outstanding,Outstanding
+NC065,Hantam,2022,Unqualified - No findings,Clean
+NC065,Hantam,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC065,Hantam,2024,Qualified,Bad
+NC065,Hantam,2025,Qualified,Bad
+NC066,Karoo Hoogland,2017,Qualified,Bad
+NC066,Karoo Hoogland,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC066,Karoo Hoogland,2019,Qualified,Bad
+NC066,Karoo Hoogland,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC066,Karoo Hoogland,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC066,Karoo Hoogland,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC066,Karoo Hoogland,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC066,Karoo Hoogland,2024,Qualified,Bad
+NC066,Karoo Hoogland,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC067,Khai-Ma,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC067,Khai-Ma,2018,Qualified,Bad
+NC067,Khai-Ma,2019,Qualified,Bad
+NC067,Khai-Ma,2020,Qualified,Bad
+NC067,Khai-Ma,2021,Qualified,Bad
+NC067,Khai-Ma,2022,Qualified,Bad
+NC067,Khai-Ma,2023,Qualified,Bad
+NC067,Khai-Ma,2024,Qualified,Bad
+NC067,Khai-Ma,2025,Qualified,Bad
+NC071,Ubuntu,2017,Qualified,Bad
+NC071,Ubuntu,2018,Qualified,Bad
+NC071,Ubuntu,2019,Qualified,Bad
+NC071,Ubuntu,2020,Qualified,Bad
+NC071,Ubuntu,2021,Qualified,Bad
+NC071,Ubuntu,2022,Qualified,Bad
+NC071,Ubuntu,2023,Qualified,Bad
+NC071,Ubuntu,2024,Qualified,Bad
+NC071,Ubuntu,2025,Qualified,Bad
+NC072,Umsobomvu,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC072,Umsobomvu,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC072,Umsobomvu,2019,Qualified,Bad
+NC072,Umsobomvu,2020,Qualified,Bad
+NC072,Umsobomvu,2021,Qualified,Bad
+NC072,Umsobomvu,2022,Qualified,Bad
+NC072,Umsobomvu,2023,Qualified,Bad
+NC072,Umsobomvu,2024,Qualified,Bad
+NC072,Umsobomvu,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC073,Emthanjeni,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC073,Emthanjeni,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC073,Emthanjeni,2019,Qualified,Bad
+NC073,Emthanjeni,2020,Qualified,Bad
+NC073,Emthanjeni,2021,Qualified,Bad
+NC073,Emthanjeni,2022,Qualified,Bad
+NC073,Emthanjeni,2023,Qualified,Bad
+NC073,Emthanjeni,2024,Qualified,Bad
+NC073,Emthanjeni,2025,Qualified,Bad
+NC074,Kareeberg,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC074,Kareeberg,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC074,Kareeberg,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC074,Kareeberg,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC074,Kareeberg,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC074,Kareeberg,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC074,Kareeberg,2023,Outstanding,Outstanding
+NC074,Kareeberg,2024,Disclaimer of opinion,Bad
+NC074,Kareeberg,2025,Qualified,Bad
+NC075,Renosterberg,2017,Qualified,Bad
+NC075,Renosterberg,2018,Outstanding,Outstanding
+NC075,Renosterberg,2019,Outstanding,Outstanding
+NC075,Renosterberg,2020,Disclaimer of opinion,Bad
+NC075,Renosterberg,2021,Outstanding,Outstanding
+NC075,Renosterberg,2022,Disclaimer of opinion,Bad
+NC075,Renosterberg,2023,Qualified,Bad
+NC075,Renosterberg,2024,Qualified,Bad
+NC075,Renosterberg,2025,Qualified,Bad
+NC076,Thembelihle,2017,Qualified,Bad
+NC076,Thembelihle,2018,Qualified,Bad
+NC076,Thembelihle,2019,Qualified,Bad
+NC076,Thembelihle,2020,Qualified,Bad
+NC076,Thembelihle,2021,Qualified,Bad
+NC076,Thembelihle,2022,Qualified,Bad
+NC076,Thembelihle,2023,Qualified,Bad
+NC076,Thembelihle,2024,Qualified,Bad
+NC076,Thembelihle,2025,Qualified,Bad
+NC077,Siyathemba,2017,Disclaimer of opinion,Bad
+NC077,Siyathemba,2018,Qualified,Bad
+NC077,Siyathemba,2019,Qualified,Bad
+NC077,Siyathemba,2020,Qualified,Bad
+NC077,Siyathemba,2021,Qualified,Bad
+NC077,Siyathemba,2022,Qualified,Bad
+NC077,Siyathemba,2023,Qualified,Bad
+NC077,Siyathemba,2024,Qualified,Bad
+NC077,Siyathemba,2025,Qualified,Bad
+NC078,Siyancuma,2017,Qualified,Bad
+NC078,Siyancuma,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC078,Siyancuma,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC078,Siyancuma,2020,Qualified,Bad
+NC078,Siyancuma,2021,Qualified,Bad
+NC078,Siyancuma,2022,Qualified,Bad
+NC078,Siyancuma,2023,Qualified,Bad
+NC078,Siyancuma,2024,Qualified,Bad
+NC078,Siyancuma,2025,Qualified,Bad
+NC082,!Kai! Garib,2017,Qualified,Bad
+NC082,!Kai! Garib,2018,Qualified,Bad
+NC082,!Kai! Garib,2019,Disclaimer of opinion,Bad
+NC082,!Kai! Garib,2020,Disclaimer of opinion,Bad
+NC082,!Kai! Garib,2021,Outstanding,Outstanding
+NC082,!Kai! Garib,2022,Qualified,Bad
+NC082,!Kai! Garib,2023,Outstanding,Outstanding
+NC082,!Kai! Garib,2024,Qualified,Bad
+NC082,!Kai! Garib,2025,Qualified,Bad
+NC084,!Kheis,2017,Qualified,Bad
+NC084,!Kheis,2018,Disclaimer of opinion,Bad
+NC084,!Kheis,2019,Disclaimer of opinion,Bad
+NC084,!Kheis,2020,Disclaimer of opinion,Bad
+NC084,!Kheis,2021,Outstanding,Outstanding
+NC084,!Kheis,2022,Disclaimer of opinion,Bad
+NC084,!Kheis,2023,Disclaimer of opinion,Bad
+NC084,!Kheis,2024,Disclaimer of opinion,Bad
+NC084,!Kheis,2025,Qualified,Bad
+NC085,Tsantsabane,2017,Disclaimer of opinion,Bad
+NC085,Tsantsabane,2018,Disclaimer of opinion,Bad
+NC085,Tsantsabane,2019,Outstanding,Outstanding
+NC085,Tsantsabane,2020,Qualified,Bad
+NC085,Tsantsabane,2021,Qualified,Bad
+NC085,Tsantsabane,2022,Qualified,Bad
+NC085,Tsantsabane,2023,Qualified,Bad
+NC085,Tsantsabane,2024,Disclaimer of opinion,Bad
+NC085,Tsantsabane,2025,Qualified,Bad
+NC086,Kgatelopele,2017,Disclaimer of opinion,Bad
+NC086,Kgatelopele,2018,Disclaimer of opinion,Bad
+NC086,Kgatelopele,2019,Disclaimer of opinion,Bad
+NC086,Kgatelopele,2020,Qualified,Bad
+NC086,Kgatelopele,2021,Outstanding,Outstanding
+NC086,Kgatelopele,2022,Disclaimer of opinion,Bad
+NC086,Kgatelopele,2023,Qualified,Bad
+NC086,Kgatelopele,2024,Qualified,Bad
+NC086,Kgatelopele,2025,Qualified,Bad
+NC087,Dawid Kruiper,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC087,Dawid Kruiper,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC087,Dawid Kruiper,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC087,Dawid Kruiper,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC087,Dawid Kruiper,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC087,Dawid Kruiper,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC087,Dawid Kruiper,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC087,Dawid Kruiper,2024,Qualified,Bad
+NC087,Dawid Kruiper,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC091,Sol Plaatje,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC091,Sol Plaatje,2018,Qualified,Bad
+NC091,Sol Plaatje,2019,Qualified,Bad
+NC091,Sol Plaatje,2020,Qualified,Bad
+NC091,Sol Plaatje,2021,Qualified,Bad
+NC091,Sol Plaatje,2022,Qualified,Bad
+NC091,Sol Plaatje,2023,Qualified,Bad
+NC091,Sol Plaatje,2024,Qualified,Bad
+NC091,Sol Plaatje,2025,Qualified,Bad
+NC092,Dikgatlong,2017,Qualified,Bad
+NC092,Dikgatlong,2018,Disclaimer of opinion,Bad
+NC092,Dikgatlong,2019,Disclaimer of opinion,Bad
+NC092,Dikgatlong,2020,Qualified,Bad
+NC092,Dikgatlong,2021,Qualified,Bad
+NC092,Dikgatlong,2022,Qualified,Bad
+NC092,Dikgatlong,2023,Qualified,Bad
+NC092,Dikgatlong,2024,Qualified,Bad
+NC092,Dikgatlong,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC093,Magareng,2017,Qualified,Bad
+NC093,Magareng,2018,Qualified,Bad
+NC093,Magareng,2019,Qualified,Bad
+NC093,Magareng,2020,Qualified,Bad
+NC093,Magareng,2021,Qualified,Bad
+NC093,Magareng,2022,Qualified,Bad
+NC093,Magareng,2023,Qualified,Bad
+NC093,Magareng,2024,Qualified,Bad
+NC093,Magareng,2025,Qualified,Bad
+NC094,Phokwane,2017,Outstanding,Outstanding
+NC094,Phokwane,2018,Outstanding,Outstanding
+NC094,Phokwane,2019,Outstanding,Outstanding
+NC094,Phokwane,2020,Disclaimer of opinion,Bad
+NC094,Phokwane,2021,Outstanding,Outstanding
+NC094,Phokwane,2022,Qualified,Bad
+NC094,Phokwane,2023,Outstanding,Outstanding
+NC094,Phokwane,2024,Qualified,Bad
+NC094,Phokwane,2025,Qualified,Bad
+NC451,Joe Morolong,2017,Disclaimer of opinion,Bad
+NC451,Joe Morolong,2018,Disclaimer of opinion,Bad
+NC451,Joe Morolong,2019,Disclaimer of opinion,Bad
+NC451,Joe Morolong,2020,Disclaimer of opinion,Bad
+NC451,Joe Morolong,2021,Outstanding,Outstanding
+NC451,Joe Morolong,2022,Disclaimer of opinion,Bad
+NC451,Joe Morolong,2023,Disclaimer of opinion,Bad
+NC451,Joe Morolong,2024,Qualified,Bad
+NC451,Joe Morolong,2025,Qualified,Bad
+NC452,Ga-Segonyana,2017,Qualified,Bad
+NC452,Ga-Segonyana,2018,Qualified,Bad
+NC452,Ga-Segonyana,2019,Outstanding,Outstanding
+NC452,Ga-Segonyana,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC452,Ga-Segonyana,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC452,Ga-Segonyana,2022,Qualified,Bad
+NC452,Ga-Segonyana,2023,Qualified,Bad
+NC452,Ga-Segonyana,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC452,Ga-Segonyana,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC453,Gamagara,2017,Qualified,Bad
+NC453,Gamagara,2018,Disclaimer of opinion,Bad
+NC453,Gamagara,2019,Qualified,Bad
+NC453,Gamagara,2020,Qualified,Bad
+NC453,Gamagara,2021,Qualified,Bad
+NC453,Gamagara,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC453,Gamagara,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC453,Gamagara,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+NC453,Gamagara,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+NMA,Nelson Mandela Bay,2017,Qualified,Bad
+NMA,Nelson Mandela Bay,2018,Qualified,Bad
+NMA,Nelson Mandela Bay,2019,Outstanding,Outstanding
+NMA,Nelson Mandela Bay,2020,Qualified,Bad
+NMA,Nelson Mandela Bay,2021,Qualified,Bad
+NMA,Nelson Mandela Bay,2022,Qualified,Bad
+NMA,Nelson Mandela Bay,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+NMA,Nelson Mandela Bay,2024,Qualified,Bad
+NMA,Nelson Mandela Bay,2025,Qualified,Bad
+NW371,Moretele,2017,Qualified,Bad
+NW371,Moretele,2018,Qualified,Bad
+NW371,Moretele,2019,Qualified,Bad
+NW371,Moretele,2020,Qualified,Bad
+NW371,Moretele,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+NW371,Moretele,2022,Qualified,Bad
+NW371,Moretele,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+NW371,Moretele,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+NW371,Moretele,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+NW372,Madibeng,2017,Disclaimer of opinion,Bad
+NW372,Madibeng,2018,Disclaimer of opinion,Bad
+NW372,Madibeng,2019,Disclaimer of opinion,Bad
+NW372,Madibeng,2020,Disclaimer of opinion,Bad
+NW372,Madibeng,2021,Disclaimer of opinion,Bad
+NW372,Madibeng,2022,Disclaimer of opinion,Bad
+NW372,Madibeng,2023,Adverse opinion,Bad
+NW372,Madibeng,2024,Qualified,Bad
+NW372,Madibeng,2025,Qualified,Bad
+NW373,Rustenburg,2017,Qualified,Bad
+NW373,Rustenburg,2018,Qualified,Bad
+NW373,Rustenburg,2019,Qualified,Bad
+NW373,Rustenburg,2020,Disclaimer of opinion,Bad
+NW373,Rustenburg,2021,Qualified,Bad
+NW373,Rustenburg,2022,Qualified,Bad
+NW373,Rustenburg,2023,Qualified,Bad
+NW373,Rustenburg,2024,Qualified,Bad
+NW373,Rustenburg,2025,Qualified,Bad
+NW374,Kgetlengrivier,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+NW374,Kgetlengrivier,2018,Disclaimer of opinion,Bad
+NW374,Kgetlengrivier,2019,Disclaimer of opinion,Bad
+NW374,Kgetlengrivier,2020,Disclaimer of opinion,Bad
+NW374,Kgetlengrivier,2021,Disclaimer of opinion,Bad
+NW374,Kgetlengrivier,2022,Disclaimer of opinion,Bad
+NW374,Kgetlengrivier,2023,Qualified,Bad
+NW374,Kgetlengrivier,2024,Qualified,Bad
+NW374,Kgetlengrivier,2025,Qualified,Bad
+NW375,Moses Kotane,2017,Disclaimer of opinion,Bad
+NW375,Moses Kotane,2018,Disclaimer of opinion,Bad
+NW375,Moses Kotane,2019,Qualified,Bad
+NW375,Moses Kotane,2020,Qualified,Bad
+NW375,Moses Kotane,2021,Qualified,Bad
+NW375,Moses Kotane,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+NW375,Moses Kotane,2023,Qualified,Bad
+NW375,Moses Kotane,2024,Qualified,Bad
+NW375,Moses Kotane,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+NW381,Ratlou,2017,Qualified,Bad
+NW381,Ratlou,2018,Qualified,Bad
+NW381,Ratlou,2019,Disclaimer of opinion,Bad
+NW381,Ratlou,2020,Disclaimer of opinion,Bad
+NW381,Ratlou,2021,Disclaimer of opinion,Bad
+NW381,Ratlou,2022,Disclaimer of opinion,Bad
+NW381,Ratlou,2023,Disclaimer of opinion,Bad
+NW381,Ratlou,2024,Disclaimer of opinion,Bad
+NW381,Ratlou,2025,Qualified,Bad
+NW382,Tswaing,2017,Qualified,Bad
+NW382,Tswaing,2018,Qualified,Bad
+NW382,Tswaing,2019,Qualified,Bad
+NW382,Tswaing,2020,Qualified,Bad
+NW382,Tswaing,2021,Qualified,Bad
+NW382,Tswaing,2022,Qualified,Bad
+NW382,Tswaing,2023,Qualified,Bad
+NW382,Tswaing,2024,Qualified,Bad
+NW382,Tswaing,2025,Qualified,Bad
+NW383,Mafikeng,2017,Qualified,Bad
+NW383,Mafikeng,2018,Disclaimer of opinion,Bad
+NW383,Mafikeng,2019,Disclaimer of opinion,Bad
+NW383,Mafikeng,2020,Qualified,Bad
+NW383,Mafikeng,2021,Qualified,Bad
+NW383,Mafikeng,2022,Qualified,Bad
+NW383,Mafikeng,2023,Qualified,Bad
+NW383,Mafikeng,2024,Qualified,Bad
+NW383,Mafikeng,2025,Qualified,Bad
+NW384,Ditsobotla,2017,Disclaimer of opinion,Bad
+NW384,Ditsobotla,2018,Disclaimer of opinion,Bad
+NW384,Ditsobotla,2019,Disclaimer of opinion,Bad
+NW384,Ditsobotla,2020,Disclaimer of opinion,Bad
+NW384,Ditsobotla,2021,Outstanding,Outstanding
+NW384,Ditsobotla,2022,Outstanding,Outstanding
+NW384,Ditsobotla,2023,Outstanding,Outstanding
+NW384,Ditsobotla,2024,Disclaimer of opinion,Bad
+NW384,Ditsobotla,2025,Disclaimer of opinion,Bad
+NW385,Ramotshere Moiloa,2017,Qualified,Bad
+NW385,Ramotshere Moiloa,2018,Disclaimer of opinion,Bad
+NW385,Ramotshere Moiloa,2019,Disclaimer of opinion,Bad
+NW385,Ramotshere Moiloa,2020,Disclaimer of opinion,Bad
+NW385,Ramotshere Moiloa,2021,Outstanding,Outstanding
+NW385,Ramotshere Moiloa,2022,Qualified,Bad
+NW385,Ramotshere Moiloa,2023,Qualified,Bad
+NW385,Ramotshere Moiloa,2024,Qualified,Bad
+NW385,Ramotshere Moiloa,2025,Qualified,Bad
+NW392,Naledi (NW),2017,Qualified,Bad
+NW392,Naledi (NW),2018,Disclaimer of opinion,Bad
+NW392,Naledi (NW),2019,Outstanding,Outstanding
+NW392,Naledi (NW),2020,Disclaimer of opinion,Bad
+NW392,Naledi (NW),2021,Disclaimer of opinion,Bad
+NW392,Naledi (NW),2022,Disclaimer of opinion,Bad
+NW392,Naledi (NW),2023,Adverse opinion,Bad
+NW392,Naledi (NW),2024,Qualified,Bad
+NW392,Naledi (NW),2025,Qualified,Bad
+NW393,Mamusa,2017,Disclaimer of opinion,Bad
+NW393,Mamusa,2018,Disclaimer of opinion,Bad
+NW393,Mamusa,2019,Outstanding,Outstanding
+NW393,Mamusa,2020,Disclaimer of opinion,Bad
+NW393,Mamusa,2021,Disclaimer of opinion,Bad
+NW393,Mamusa,2022,Disclaimer of opinion,Bad
+NW393,Mamusa,2023,Outstanding,Outstanding
+NW393,Mamusa,2024,Adverse opinion,Bad
+NW393,Mamusa,2025,Qualified,Bad
+NW394,Greater Taung,2017,Qualified,Bad
+NW394,Greater Taung,2018,Qualified,Bad
+NW394,Greater Taung,2019,Outstanding,Outstanding
+NW394,Greater Taung,2020,Disclaimer of opinion,Bad
+NW394,Greater Taung,2021,Disclaimer of opinion,Bad
+NW394,Greater Taung,2022,Qualified,Bad
+NW394,Greater Taung,2023,Qualified,Bad
+NW394,Greater Taung,2024,Qualified,Bad
+NW394,Greater Taung,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+NW396,Lekwa-Teemane,2017,Disclaimer of opinion,Bad
+NW396,Lekwa-Teemane,2018,Disclaimer of opinion,Bad
+NW396,Lekwa-Teemane,2019,Disclaimer of opinion,Bad
+NW396,Lekwa-Teemane,2020,Disclaimer of opinion,Bad
+NW396,Lekwa-Teemane,2021,Qualified,Bad
+NW396,Lekwa-Teemane,2022,Disclaimer of opinion,Bad
+NW396,Lekwa-Teemane,2023,Disclaimer of opinion,Bad
+NW396,Lekwa-Teemane,2024,Disclaimer of opinion,Bad
+NW396,Lekwa-Teemane,2025,Adverse opinion,Bad
+NW397,Kagisano-Molopo,2017,Qualified,Bad
+NW397,Kagisano-Molopo,2018,Disclaimer of opinion,Bad
+NW397,Kagisano-Molopo,2019,Qualified,Bad
+NW397,Kagisano-Molopo,2020,Qualified,Bad
+NW397,Kagisano-Molopo,2021,Qualified,Bad
+NW397,Kagisano-Molopo,2022,Qualified,Bad
+NW397,Kagisano-Molopo,2023,Qualified,Bad
+NW397,Kagisano-Molopo,2024,Adverse opinion,Bad
+NW397,Kagisano-Molopo,2025,Adverse opinion,Bad
+NW403,City of Matlosana,2017,Qualified,Bad
+NW403,City of Matlosana,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+NW403,City of Matlosana,2019,Qualified,Bad
+NW403,City of Matlosana,2020,Qualified,Bad
+NW403,City of Matlosana,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+NW403,City of Matlosana,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+NW403,City of Matlosana,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+NW403,City of Matlosana,2024,Qualified,Bad
+NW403,City of Matlosana,2025,Qualified,Bad
+NW404,Maquassi Hills,2017,Qualified,Bad
+NW404,Maquassi Hills,2018,Disclaimer of opinion,Bad
+NW404,Maquassi Hills,2019,Disclaimer of opinion,Bad
+NW404,Maquassi Hills,2020,Disclaimer of opinion,Bad
+NW404,Maquassi Hills,2021,Disclaimer of opinion,Bad
+NW404,Maquassi Hills,2022,Disclaimer of opinion,Bad
+NW404,Maquassi Hills,2023,Disclaimer of opinion,Bad
+NW404,Maquassi Hills,2024,Adverse opinion,Bad
+NW404,Maquassi Hills,2025,Adverse opinion,Bad
+NW405,J B Marks,2017,Disclaimer of opinion,Bad
+NW405,J B Marks,2018,Qualified,Bad
+NW405,J B Marks,2019,Qualified,Bad
+NW405,J B Marks,2020,Qualified,Bad
+NW405,J B Marks,2021,Qualified,Bad
+NW405,J B Marks,2022,Qualified,Bad
+NW405,J B Marks,2023,Qualified,Bad
+NW405,J B Marks,2024,Qualified,Bad
+NW405,J B Marks,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+TSH,City of Tshwane,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+TSH,City of Tshwane,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+TSH,City of Tshwane,2019,Outstanding,Outstanding
+TSH,City of Tshwane,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+TSH,City of Tshwane,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+TSH,City of Tshwane,2022,Adverse opinion,Bad
+TSH,City of Tshwane,2023,Qualified,Bad
+TSH,City of Tshwane,2024,Qualified,Bad
+TSH,City of Tshwane,2025,Qualified,Bad
+WC011,Matzikama,2017,Unqualified - No findings,Clean
+WC011,Matzikama,2018,Unqualified - No findings,Clean
+WC011,Matzikama,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC011,Matzikama,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC011,Matzikama,2021,Unqualified - No findings,Clean
+WC011,Matzikama,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC011,Matzikama,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC011,Matzikama,2024,Unqualified - No findings,Clean
+WC011,Matzikama,2025,Unqualified - No findings,Clean
+WC012,Cederberg,2017,Unqualified - No findings,Clean
+WC012,Cederberg,2018,Unqualified - No findings,Clean
+WC012,Cederberg,2019,Unqualified - No findings,Clean
+WC012,Cederberg,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC012,Cederberg,2021,Unqualified - No findings,Clean
+WC012,Cederberg,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC012,Cederberg,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC012,Cederberg,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC012,Cederberg,2025,Unqualified - No findings,Clean
+WC013,Bergrivier,2017,Unqualified - No findings,Clean
+WC013,Bergrivier,2018,Unqualified - No findings,Clean
+WC013,Bergrivier,2019,Unqualified - No findings,Clean
+WC013,Bergrivier,2020,Unqualified - No findings,Clean
+WC013,Bergrivier,2021,Unqualified - No findings,Clean
+WC013,Bergrivier,2022,Unqualified - No findings,Clean
+WC013,Bergrivier,2023,Unqualified - No findings,Clean
+WC013,Bergrivier,2024,Unqualified - No findings,Clean
+WC013,Bergrivier,2025,Unqualified - No findings,Clean
+WC014,Saldanha Bay,2017,Unqualified - No findings,Clean
+WC014,Saldanha Bay,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC014,Saldanha Bay,2019,Unqualified - No findings,Clean
+WC014,Saldanha Bay,2020,Unqualified - No findings,Clean
+WC014,Saldanha Bay,2021,Unqualified - No findings,Clean
+WC014,Saldanha Bay,2022,Unqualified - No findings,Clean
+WC014,Saldanha Bay,2023,Unqualified - No findings,Clean
+WC014,Saldanha Bay,2024,Unqualified - No findings,Clean
+WC014,Saldanha Bay,2025,Unqualified - No findings,Clean
+WC015,Swartland,2017,Unqualified - No findings,Clean
+WC015,Swartland,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC015,Swartland,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC015,Swartland,2020,Unqualified - No findings,Clean
+WC015,Swartland,2021,Unqualified - No findings,Clean
+WC015,Swartland,2022,Unqualified - No findings,Clean
+WC015,Swartland,2023,Unqualified - No findings,Clean
+WC015,Swartland,2024,Unqualified - No findings,Clean
+WC015,Swartland,2025,Unqualified - No findings,Clean
+WC022,Witzenberg,2017,Unqualified - No findings,Clean
+WC022,Witzenberg,2018,Unqualified - No findings,Clean
+WC022,Witzenberg,2019,Unqualified - No findings,Clean
+WC022,Witzenberg,2020,Unqualified - No findings,Clean
+WC022,Witzenberg,2021,Unqualified - No findings,Clean
+WC022,Witzenberg,2022,Unqualified - No findings,Clean
+WC022,Witzenberg,2023,Unqualified - No findings,Clean
+WC022,Witzenberg,2024,Unqualified - No findings,Clean
+WC022,Witzenberg,2025,Unqualified - No findings,Clean
+WC023,Drakenstein,2017,Unqualified - No findings,Clean
+WC023,Drakenstein,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC023,Drakenstein,2019,Unqualified - No findings,Clean
+WC023,Drakenstein,2020,Unqualified - No findings,Clean
+WC023,Drakenstein,2021,Unqualified - No findings,Clean
+WC023,Drakenstein,2022,Unqualified - No findings,Clean
+WC023,Drakenstein,2023,Unqualified - No findings,Clean
+WC023,Drakenstein,2024,Unqualified - No findings,Clean
+WC023,Drakenstein,2025,Unqualified - No findings,Clean
+WC024,Stellenbosch,2017,Unqualified - No findings,Clean
+WC024,Stellenbosch,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC024,Stellenbosch,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC024,Stellenbosch,2020,Unqualified - No findings,Clean
+WC024,Stellenbosch,2021,Unqualified - No findings,Clean
+WC024,Stellenbosch,2022,Unqualified - No findings,Clean
+WC024,Stellenbosch,2023,Unqualified - No findings,Clean
+WC024,Stellenbosch,2024,Unqualified - No findings,Clean
+WC024,Stellenbosch,2025,Unqualified - No findings,Clean
+WC025,Breede Valley,2017,Unqualified - No findings,Clean
+WC025,Breede Valley,2018,Unqualified - No findings,Clean
+WC025,Breede Valley,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC025,Breede Valley,2020,Unqualified - No findings,Clean
+WC025,Breede Valley,2021,Unqualified - No findings,Clean
+WC025,Breede Valley,2022,Unqualified - No findings,Clean
+WC025,Breede Valley,2023,Unqualified - No findings,Clean
+WC025,Breede Valley,2024,Unqualified - No findings,Clean
+WC025,Breede Valley,2025,Unqualified - No findings,Clean
+WC026,Langeberg,2017,Unqualified - No findings,Clean
+WC026,Langeberg,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC026,Langeberg,2019,Unqualified - No findings,Clean
+WC026,Langeberg,2020,Unqualified - No findings,Clean
+WC026,Langeberg,2021,Unqualified - No findings,Clean
+WC026,Langeberg,2022,Unqualified - No findings,Clean
+WC026,Langeberg,2023,Unqualified - No findings,Clean
+WC026,Langeberg,2024,Unqualified - No findings,Clean
+WC026,Langeberg,2025,Unqualified - No findings,Clean
+WC031,Theewaterskloof,2017,Unqualified - No findings,Clean
+WC031,Theewaterskloof,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC031,Theewaterskloof,2019,Unqualified - No findings,Clean
+WC031,Theewaterskloof,2020,Unqualified - No findings,Clean
+WC031,Theewaterskloof,2021,Unqualified - No findings,Clean
+WC031,Theewaterskloof,2022,Unqualified - No findings,Clean
+WC031,Theewaterskloof,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC031,Theewaterskloof,2024,Qualified,Bad
+WC031,Theewaterskloof,2025,Qualified,Bad
+WC032,Overstrand,2017,Unqualified - No findings,Clean
+WC032,Overstrand,2018,Unqualified - No findings,Clean
+WC032,Overstrand,2019,Unqualified - No findings,Clean
+WC032,Overstrand,2020,Unqualified - No findings,Clean
+WC032,Overstrand,2021,Unqualified - No findings,Clean
+WC032,Overstrand,2022,Unqualified - No findings,Clean
+WC032,Overstrand,2023,Unqualified - No findings,Clean
+WC032,Overstrand,2024,Unqualified - No findings,Clean
+WC032,Overstrand,2025,Unqualified - No findings,Clean
+WC033,Cape Agulhas,2017,Unqualified - No findings,Clean
+WC033,Cape Agulhas,2018,Unqualified - No findings,Clean
+WC033,Cape Agulhas,2019,Unqualified - No findings,Clean
+WC033,Cape Agulhas,2020,Unqualified - No findings,Clean
+WC033,Cape Agulhas,2021,Unqualified - No findings,Clean
+WC033,Cape Agulhas,2022,Unqualified - No findings,Clean
+WC033,Cape Agulhas,2023,Unqualified - No findings,Clean
+WC033,Cape Agulhas,2024,Unqualified - No findings,Clean
+WC033,Cape Agulhas,2025,Unqualified - No findings,Clean
+WC034,Swellendam,2017,Unqualified - No findings,Clean
+WC034,Swellendam,2018,Unqualified - No findings,Clean
+WC034,Swellendam,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC034,Swellendam,2020,Unqualified - No findings,Clean
+WC034,Swellendam,2021,Unqualified - No findings,Clean
+WC034,Swellendam,2022,Unqualified - No findings,Clean
+WC034,Swellendam,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC034,Swellendam,2024,Unqualified - No findings,Clean
+WC034,Swellendam,2025,Unqualified - No findings,Clean
+WC041,Kannaland,2017,Qualified,Bad
+WC041,Kannaland,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC041,Kannaland,2019,Outstanding,Outstanding
+WC041,Kannaland,2020,Qualified,Bad
+WC041,Kannaland,2021,Outstanding,Outstanding
+WC041,Kannaland,2022,Disclaimer of opinion,Bad
+WC041,Kannaland,2023,Outstanding,Outstanding
+WC041,Kannaland,2024,Disclaimer of opinion,Bad
+WC041,Kannaland,2025,Disclaimer of opinion,Bad
+WC042,Hessequa,2017,Unqualified - No findings,Clean
+WC042,Hessequa,2018,Unqualified - No findings,Clean
+WC042,Hessequa,2019,Unqualified - No findings,Clean
+WC042,Hessequa,2020,Unqualified - No findings,Clean
+WC042,Hessequa,2021,Unqualified - No findings,Clean
+WC042,Hessequa,2022,Unqualified - No findings,Clean
+WC042,Hessequa,2023,Unqualified - No findings,Clean
+WC042,Hessequa,2024,Unqualified - No findings,Clean
+WC042,Hessequa,2025,Unqualified - No findings,Clean
+WC043,Mossel Bay,2017,Unqualified - No findings,Clean
+WC043,Mossel Bay,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC043,Mossel Bay,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC043,Mossel Bay,2020,Unqualified - No findings,Clean
+WC043,Mossel Bay,2021,Unqualified - No findings,Clean
+WC043,Mossel Bay,2022,Unqualified - No findings,Clean
+WC043,Mossel Bay,2023,Unqualified - No findings,Clean
+WC043,Mossel Bay,2024,Unqualified - No findings,Clean
+WC043,Mossel Bay,2025,Unqualified - No findings,Clean
+WC044,George,2017,Unqualified - No findings,Clean
+WC044,George,2018,Qualified,Bad
+WC044,George,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC044,George,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC044,George,2021,Unqualified - No findings,Clean
+WC044,George,2022,Unqualified - No findings,Clean
+WC044,George,2023,Unqualified - No findings,Clean
+WC044,George,2024,Unqualified - No findings,Clean
+WC044,George,2025,Unqualified - No findings,Clean
+WC045,Oudtshoorn,2017,Qualified,Bad
+WC045,Oudtshoorn,2018,Qualified,Bad
+WC045,Oudtshoorn,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC045,Oudtshoorn,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC045,Oudtshoorn,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC045,Oudtshoorn,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC045,Oudtshoorn,2023,Unqualified - No findings,Clean
+WC045,Oudtshoorn,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC045,Oudtshoorn,2025,Unqualified - No findings,Clean
+WC047,Bitou,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC047,Bitou,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC047,Bitou,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC047,Bitou,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC047,Bitou,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC047,Bitou,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC047,Bitou,2023,Unqualified - No findings,Clean
+WC047,Bitou,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC047,Bitou,2025,Qualified,Bad
+WC048,Knysna,2017,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC048,Knysna,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC048,Knysna,2019,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC048,Knysna,2020,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC048,Knysna,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC048,Knysna,2022,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC048,Knysna,2023,Qualified,Bad
+WC048,Knysna,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC048,Knysna,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC051,Laingsburg,2017,Qualified,Bad
+WC051,Laingsburg,2018,Qualified,Bad
+WC051,Laingsburg,2019,Qualified,Bad
+WC051,Laingsburg,2020,Qualified,Bad
+WC051,Laingsburg,2021,Outstanding,Outstanding
+WC051,Laingsburg,2022,Adverse opinion,Bad
+WC051,Laingsburg,2023,Adverse opinion,Bad
+WC051,Laingsburg,2024,Adverse opinion,Bad
+WC051,Laingsburg,2025,Adverse opinion,Bad
+WC052,Prince Albert,2017,Unqualified - No findings,Clean
+WC052,Prince Albert,2018,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC052,Prince Albert,2019,Unqualified - No findings,Clean
+WC052,Prince Albert,2020,Unqualified - No findings,Clean
+WC052,Prince Albert,2021,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC052,Prince Albert,2022,Unqualified - No findings,Clean
+WC052,Prince Albert,2023,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC052,Prince Albert,2024,Unqualified - Emphasis of Matter items,Unqualified with findings
+WC052,Prince Albert,2025,Qualified,Bad
+WC053,Beaufort West,2017,Disclaimer of opinion,Bad
+WC053,Beaufort West,2018,Qualified,Bad
+WC053,Beaufort West,2019,Qualified,Bad
+WC053,Beaufort West,2020,Disclaimer of opinion,Bad
+WC053,Beaufort West,2021,Outstanding,Outstanding
+WC053,Beaufort West,2022,Qualified,Bad
+WC053,Beaufort West,2023,Qualified,Bad
+WC053,Beaufort West,2024,Qualified,Bad
+WC053,Beaufort West,2025,Unqualified - Emphasis of Matter items,Unqualified with findings
