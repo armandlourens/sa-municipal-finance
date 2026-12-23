@@ -7,6 +7,16 @@ GO
 USE MunicipalFinance;
 GO
 
+-- Remove old tables so this script can be rerun from scratch.
+-- Fact tables go first, because they reference the dimensions.
+-- Warning: this deletes any loaded data, so run load.py afterwards.
+DROP TABLE IF EXISTS fact_uifw;
+DROP TABLE IF EXISTS fact_audit;
+DROP TABLE IF EXISTS dim_spend_type;
+DROP TABLE IF EXISTS dim_opinion;
+DROP TABLE IF EXISTS dim_year;
+DROP TABLE IF EXISTS dim_municipality;
+
 -- One row per municipality
 CREATE TABLE dim_municipality (
     muni_key  INT IDENTITY(1,1) PRIMARY KEY,
