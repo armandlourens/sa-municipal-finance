@@ -6,7 +6,7 @@ A data pipeline using National Treasury's Municipal Money API.
 
 
 
-\*\*Status:\*\* in progress. Next: SQL Server star schema and Power BI dashboard.
+\*\*Status:\*\* in progress. Next: SQL analysis and Power BI dashboard.
 
 
 
@@ -33,6 +33,14 @@ python extract.py
 python clean.py
 
 ```
+
+
+
+Then run ``sql/01\_create\_schema.sql`` in SSMS (SQL Server Express) and load the
+
+data with `python load.py`.
+
+
 
 
 
