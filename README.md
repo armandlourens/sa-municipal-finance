@@ -68,13 +68,27 @@ material problems in the financial statements or could not get enough evidence.
 
 \## Limitations
 
-\- Covers 2017 to 2025 (financial year-ends). Earlier years have a different
+\- Audit results cover 2017 to 2025 (financial year-ends). Earlier years have a
 
-&#x20; number of municipalities and some implausible amounts.
+&#x20; different number of municipalities.
+
+\- Spending covers 2019 to 2025. Up to 2018, 1,225 of the amounts above R100,000
+
+&#x20; (across 242 municipalities) appear more than once under a different type or
+
+&#x20; year in the source, and it is unclear which copy is correct. See
+
+&#x20; `check\_repeats.py`.
+
+\- Spending amounts are as disclosed each year. For Tshwane, this includes older
+
+&#x20; spending only identified that year, so a spike may not be new spending.
+
+\- Only Tshwane's irregular expenditure has been checked against audited
+
+&#x20; figures so far (2020/21 and 2024/25 match to within R1).
 
 \- Zero or blank amounts may mean no figure was supplied.
-
-\- Rand amounts are not yet verified against audited financial statements.
 
 \- Irregular expenditure means rules were not followed. It is not proof of
 
@@ -95,6 +109,10 @@ material problems in the financial statements or could not get enough evidence.
 \- 2020/21 and 2023/24 check: \[The Citizen](https://www.citizen.co.za/business/municipalities-its-time-to-hold-mayors-to-account-ag)
 
 \- 2022/23 check: \[allAfrica](https://allafrica.com/stories/202408280046.html)
+
+\- Tshwane 2024/25 check: \[audited financial statements](https://lg.treasury.gov.za/supportingdocs/TSH/TSH\_Audited%20Annual%20Financial%20Statement\_2025\_Y\_20260223T113154Z\_tsakanin.pdf)
+
+\- Tshwane 2020/21 check: \[audited annual report](https://www.scribd.com/document/778204809/11-Errata-Audited-Annual-Report-for-City-of-Tshwane)
 
 
 
